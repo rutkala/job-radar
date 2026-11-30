@@ -84,3 +84,19 @@ CREATE VIEW open_jobs AS
   SELECT * FROM events QUALIFY row_number() OVER (PARTITION BY key ORDER BY seen DESC) = 1 AND event <> 'closed';
 SELECT source, count(*) FROM open_jobs GROUP BY 1 ORDER BY 2 DESC;
 ```
+
+## Market radar (potential clients)
+
+`market/` turns an open company dataset into a ranked list of potential clients for Power BI / Fabric work.
+Only code lives here; the company list, contacts and briefs are written to a private location you pass in.
+
+1. **Universe** – `python -m market.universe <pdl_companies.csv.gz> <private_dir> [--signals signals.jsonl]`
+   keeps every company with 51–1000 employees from the [People Data Labs free company dataset](https://www.peopledatalabs.com/company-dataset) (CC BY 4.0)
+   and scores it by size, how data-heavy its industry is, how reachable the country is, plus boosts from evidence.
+2. **Stage** – `market.stage.read(text)` reads job ads or website text and returns the likely maturity step
+   (0 Excel/VBA or legacy BI, 1 early Power BI, 2 growing, 3 Fabric) and the signals found.
+3. **Brief** – `market.brief.brief(company, evidence, contacts)` drafts a one-page markdown brief:
+   situation, evidence, first offer for that step, who to contact, and a placeholder for the first message,
+   which a person reviews before any contact.
+
+Data attribution: company data from People Data Labs, licensed CC BY 4.0.
