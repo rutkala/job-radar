@@ -1,18 +1,14 @@
 # Job radar, 2026-12-05
 
-**Roles: 1 new, 100 still open. Parallel work: 1 new, 99 still open.**
+**Roles: 0 new, 100 still open. Parallel work: 0 new, 100 still open.**
 
 ## Roles: new today
 
-| Score | Role | Company | Where | Posted | Notes |
-|---|---|---|---|---|---|
-| 62 | [Solutions Architect - Strategic High Tech](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-strategic-high-tech?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
+Nothing new today.
 
 ## Parallel work (alongside the current contract): new today
 
-| Score | Role | Company | Where | Posted | Notes |
-|---|---|---|---|---|---|
-| 52 | [Sigma Reporting Specialist (Contract, Remote Europe)](https://billigence.bamboohr.com/careers/691) | billigence | Remote, region not stated: (remote) |  | freelance / contract: "contract" |
+Nothing new today.
 
 ## Roles: still open
 
@@ -117,7 +113,7 @@
 | 62 | [Senior Compliance Manager, Derivatives Trade Reporting](https://job-boards.greenhouse.io/okx/jobs/8203038003) | okx | Remote, Europe or worldwide: Remote Roles - EMEA / EMEA | 2026-11-15 |  |
 | 62 | [Senior Product Manager, Pricing](https://job-boards.greenhouse.io/transfergo/jobs/6247154004) | transfergo | Poland, remote mentioned in the text: Vilnius, Lithuania / Krakow, Vilnius, Warsaw | 2026-11-04 |  |
 | 62 | [Solutions Architect - Manufacturing](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-manufacturing) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
-| 62 | [Director, AI Solutions Strategy & Planning](https://weworkremotely.com/remote-jobs/instacart-director-ai-solutions-strategy-planning) | Instacart | Remote, Europe or worldwide: Anywhere in the World |  |  |
+| 62 | [Solutions Architect - Strategic High Tech](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-strategic-high-tech?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
 
 ## Parallel work: still open
 
@@ -213,6 +209,7 @@
 | 55 | [Data Analyst – Python, SQL & PySpark (Financial Services)](https://job-boards.greenhouse.io/capco/jobs/8349196) | capco | Poland, office or hybrid: Poland - Warsaw / Poland | 2026-11-03 | freelance / contract (in text): "b2b contract" |
 | 54 | [Staff Analytics Engineer](https://job-boards.greenhouse.io/modernhealth/jobs/8950375002) | modernhealth | Remote, other timezone, open to people abroad: Remote - US | 2026-12-01 | other timezone (late-afternoon work): "pacific time zone" |
 | 54 | [Senior Contract Analyst](https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Senior-Contract-Analyst_R0008617) | premierinc | Remote, region not stated: Remote | 2026-11-24 | freelance / contract: "contract" |
+| 52 | [Sigma Reporting Specialist (Contract, Remote Europe)](https://billigence.bamboohr.com/careers/691) | billigence | Remote, region not stated: (remote) |  | freelance / contract: "contract" |
 | 52 | [Business Intelligence Engineer](https://cmtservicesinc.bamboohr.com/careers/1027) | cmtservicesinc | Remote, region not stated: (remote) |  | freelance / contract: "contract" |
 | 52 | [Data Product Engineer](https://cmtservicesinc.bamboohr.com/careers/1031) | cmtservicesinc | Remote, region not stated: (remote) |  | freelance / contract: "contract" |
 | 52 | [Sr Business Intelligence Consultant](https://duradigital.bamboohr.com/careers/70) | duradigital | Remote, region not stated: (remote) |  | freelance / contract: "contractor" |
@@ -229,25 +226,25 @@
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 3 | 0 | 0 |  |
-| ashby | 4725 | 3724 | 59782 | 27 | 5 | 0 |  |
-| bamboohr | 12656 | 9876 | 52116 | 25 | 0 | 6 |  |
-| breezy | 3828 | 2762 | 28039 | 2 | 4 | 0 |  |
-| freelancer | 0 | 1 | 53 | 5 | 0 | 0 |  |
-| greenhouse | 11931 | 7770 | 214542 | 97 | 8 | 0 | slowed down 13 times |
+| ashby | 4725 | 3723 | 59822 | 27 | 6 | 0 |  |
+| bamboohr | 12656 | 9876 | 52114 | 25 | 0 | 5 |  |
+| breezy | 3828 | 2762 | 28034 | 2 | 4 | 0 |  |
+| freelancer | 0 | 1 | 58 | 5 | 0 | 0 |  |
+| greenhouse | 11931 | 7767 | 209536 | 97 | 8 | 0 | slowed down 16 times |
 | hackernews | 0 | 1 | 652 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2536 | 1888 | 65671 | 13 | 2 | 0 |  |
+| lever | 2536 | 1888 | 65230 | 13 | 0 | 0 |  |
 | lever_eu | 126 | 85 | 3281 | 2 | 0 | 0 |  |
-| personio | 7471 | 4026 | 32310 | 2 | 2 | 0 | slowed down 38 times |
+| personio | 7471 | 3831 | 30291 | 3 | 1 | 0 | slowed down 27 times |
 | pinpoint | 89 | 88 | 2652 | 0 | 0 | 0 |  |
-| recruitee | 4147 | 691 | 11003 | 6 | 175 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| recruitee | 4147 | 705 | 13461 | 0 | 318 | 2 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 99 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 15 | 0 | 0 | 0 |  |
-| smartrecruiters | 2859 | 2857 | 59519 | 13 | 0 | 0 |  |
+| smartrecruiters | 2859 | 2857 | 59561 | 13 | 0 | 0 |  |
 | teamtailor | 3753 | 1248 | 14413 | 0 | 0 | 0 |  |
 | traffit | 546 | 435 | 6227 | 24 | 0 | 1 |  |
-| weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 |  |
-| workable | 7498 | 336 | 5309 | 0 | 20 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 5175 | 11 | 33 | 0 | 3 | 1 | asked to slow down 40 times; the rest waits for the next run |
+| weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
+| workable | 7498 | 205 | 4588 | 1 | 20 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 5175 | 0 | 0 | 0 | 1 | 2 | asked to slow down 40 times; the rest waits for the next run |
