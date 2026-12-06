@@ -1,14 +1,19 @@
-# Job radar, 2026-12-05
+# Job radar, 2026-12-06
 
-**Roles: 0 new, 100 still open. Parallel work: 0 new, 100 still open.**
+**Roles: 2 new, 100 still open. Parallel work: 1 new, 100 still open.**
 
 ## Roles: new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 69 | [Senior Product Manager, Analytics Features](https://jobicy.com/jobs/154650-senior-product-manager-analytics-features) | RevenueCat | Remote, Europe or worldwide: EMEA, Canada, USA | 2026-12-06 |  |
+| 45 | [Director, AI Strategy & Mental Health](https://jed.pinpointhq.com/en/postings/3c4db3a0-72e0-4966-8d4a-96084492870b) | jed | Remote, region not stated: Remote (remote) |  |  |
 
 ## Parallel work (alongside the current contract): new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 79 | [Global Client Assurance & Third Party Risk Analyst](https://apply.workable.com/j/560D8FBB45) | dentons-europe | Poland, remote: Poland | 2026-11-30 | audit / assessment: "assessment reports" |
 
 ## Roles: still open
 
@@ -57,7 +62,6 @@ Nothing new today.
 | 69 | [Principal Consultant, Data Integration and BI / India Operations](https://job-boards.greenhouse.io/mhi/jobs/5062615003) | mhi | Remote, Europe or worldwide: Remote, India / International, Remote | 2026-12-03 |  |
 | 69 | [Internal AI Enablement Lead](https://jobs.ashbyhq.com/n8n/fea09cae-58f1-4f3e-b4a0-daba6e7e5002) | n8n | Poland, remote: Germany, Norway, Latvia, Netherlands, Hungary, Portugal, Pol | 2026-10-13 |  |
 | 69 | [Head of Data & Analytics (iGaming)](https://jobs.ashbyhq.com/onhires/6c041e7f-0e4f-44e5-8ab5-1fc99820377e) | onhires | Remote, Europe or worldwide: Europe (remote), Ukraine | 2026-11-26 |  |
-| 69 | [Senior Product Manager, Analytics Features](https://jobs.ashbyhq.com/revenuecat/7a64d716-1a66-49d0-910b-a07d36d0b498) | revenuecat | Remote, Europe or worldwide: Americas, EMEA | 2026-09-18 |  |
 | 69 | [Staff Product Manager, Longitudinal Patient Record](https://weworkremotely.com/remote-jobs/clover-health-staff-product-manager-longitudinal-patient-record) | Clover Health | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 69 | [Product Manager](https://www.asana.com/jobs/apply/8318702?gh_jid=8318702) | asana | Poland, remote mentioned in the text: Warsaw | 2026-11-18 |  |
 | 68 | [AI Strategy Consultant](https://jobs.ashbyhq.com/hightouch-inc/e6ba1b95-f1d6-4494-a4ad-e30ad5278732) | hightouch-inc | Remote, Europe or worldwide: Remote (Europe), Paris, London | 2026-12-03 |  |
@@ -114,6 +118,7 @@ Nothing new today.
 | 62 | [Senior Product Manager, Pricing](https://job-boards.greenhouse.io/transfergo/jobs/6247154004) | transfergo | Poland, remote mentioned in the text: Vilnius, Lithuania / Krakow, Vilnius, Warsaw | 2026-11-04 |  |
 | 62 | [Solutions Architect - Manufacturing](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-manufacturing) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 62 | [Solutions Architect - Strategic High Tech](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-strategic-high-tech?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
+| 62 | [Director, AI Solutions Strategy & Planning](https://weworkremotely.com/remote-jobs/instacart-director-ai-solutions-strategy-planning) | Instacart | Remote, Europe or worldwide: Anywhere in the World |  |  |
 
 ## Parallel work: still open
 
@@ -225,26 +230,26 @@ Nothing new today.
 | Source | Companies known | Checked today | Jobs read | Matches | Gone | Errors | Note |
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
-| arbeitnow | 0 | 1 | 1500 | 3 | 0 | 0 |  |
-| ashby | 4725 | 3723 | 59822 | 27 | 6 | 0 |  |
-| bamboohr | 12656 | 9876 | 52114 | 25 | 0 | 5 |  |
-| breezy | 3828 | 2762 | 28034 | 2 | 4 | 0 |  |
-| freelancer | 0 | 1 | 58 | 5 | 0 | 0 |  |
-| greenhouse | 11931 | 7767 | 209536 | 97 | 8 | 0 | slowed down 16 times |
-| hackernews | 0 | 1 | 652 | 0 | 0 | 0 |  |
+| arbeitnow | 0 | 1 | 1500 | 4 | 0 | 0 |  |
+| ashby | 4788 | 3784 | 60573 | 27 | 6 | 0 |  |
+| bamboohr | 12656 | 9873 | 52116 | 25 | 0 | 5 |  |
+| breezy | 3839 | 2771 | 28090 | 2 | 4 | 0 |  |
+| freelancer | 0 | 1 | 55 | 5 | 0 | 0 |  |
+| greenhouse | 11931 | 7765 | 210191 | 95 | 4 | 0 | slowed down 15 times |
+| hackernews | 0 | 1 | 655 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
-| jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
+| jobicy | 0 | 1 | 200 | 1 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2536 | 1888 | 65230 | 13 | 0 | 0 |  |
-| lever_eu | 126 | 85 | 3281 | 2 | 0 | 0 |  |
-| personio | 7471 | 3831 | 30291 | 3 | 1 | 0 | slowed down 27 times |
-| pinpoint | 89 | 88 | 2652 | 0 | 0 | 0 |  |
-| recruitee | 4147 | 705 | 13461 | 0 | 318 | 2 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2536 | 1888 | 65229 | 13 | 0 | 0 |  |
+| lever_eu | 126 | 85 | 3267 | 2 | 0 | 0 |  |
+| personio | 7471 | 4218 | 33723 | 3 | 1 | 0 | slowed down 39 times |
+| pinpoint | 960 | 920 | 17520 | 1 | 37 | 2 |  |
+| recruitee | 4165 | 710 | 13331 | 0 | 48 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 99 | 0 | 0 | 0 |  |
-| remotive | 0 | 1 | 15 | 0 | 0 | 0 |  |
-| smartrecruiters | 2859 | 2857 | 59561 | 13 | 0 | 0 |  |
-| teamtailor | 3753 | 1248 | 14413 | 0 | 0 | 0 |  |
-| traffit | 546 | 435 | 6227 | 24 | 0 | 1 |  |
+| remotive | 0 | 1 | 14 | 0 | 0 | 0 |  |
+| smartrecruiters | 2864 | 2862 | 59637 | 13 | 0 | 0 |  |
+| teamtailor | 3774 | 1265 | 14476 | 0 | 4 | 0 |  |
+| traffit | 554 | 443 | 6265 | 24 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 205 | 4588 | 1 | 20 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 5175 | 0 | 0 | 0 | 1 | 2 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 252 | 2010 | 2 | 20 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 5268 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
