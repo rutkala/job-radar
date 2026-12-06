@@ -480,6 +480,7 @@ authentica-solutions
 authority-brands-woofies
 autobahn-security
 automat
+autoroboto-llc
 autotiv
 auxon-corporation
 ava-labs
@@ -526,6 +527,7 @@ baicells-technologies
 baisch-engineering
 baked-bros
 baker-rehab-group
+balaena
 balanced
 balani-custom-clothiers
 bald-head-island-club
@@ -707,6 +709,7 @@ bluegrass-technologies-pty-ltd
 bluegravity
 blueprint-smiles
 bluestem-biosciences
+bluestone-health
 bluetread
 bluetree-group
 bluetruck
@@ -800,6 +803,7 @@ bright-star-studios-aps
 bright-uro
 brightflow
 brightside-collective
+brightvine
 brilliant
 brilliant-basics
 brinch-partners
@@ -1027,6 +1031,7 @@ cims
 cinetpay
 cinteot
 circle-medical
+circle-of-greatness
 circle-s-studio
 circlepoint
 circolo
@@ -1620,6 +1625,7 @@ ecomplete-careers
 ecora
 ecore-services
 ecosystems-holdings
+edfinity
 edfpowersolutions
 edfrenewables
 edge
@@ -1775,6 +1781,7 @@ everydaylabs
 everywhere-capital
 evidencecare
 evident-insights
+evitable
 evolutionmanagementinc
 evolvestudios
 evolving-texas
@@ -1908,6 +1915,7 @@ float-health
 floating-point-group
 flocknote
 floodflash
+floret
 florida-energy-advisors
 florida-flyers-flight-academy-inc
 flossy
@@ -2155,6 +2163,7 @@ goodwipes
 gopay
 gophermods
 gopowerev
+gorilla-circuits
 gosky-ai-inc
 gotenna
 gotham-gym
@@ -3253,6 +3262,7 @@ monday-night-brewing
 moneemint
 moneylion
 mono
+mono9eu
 monocle
 monrovia-volunteer-fire-rescue
 montage-marketing
@@ -3663,6 +3673,7 @@ otto-engineering-inc
 ouai
 our-english
 ourassistants
+ourbond
 ourfamilywizard
 ourritual
 ours-wellness

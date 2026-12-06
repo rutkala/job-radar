@@ -719,6 +719,7 @@ catalogicsoftware
 catalysthre
 catasyshealth
 catch22
+catenonworldwideexecutivesearch1
 catholichealthcarelimited2
 catholicsforchoice
 cavista
@@ -961,6 +962,7 @@ devtechnosyspvtltd
 dexterra
 dhis2
 diamondbrandgear
+diamondresorts
 digica
 digitaldividedata
 digitalfirstmedia
@@ -1929,6 +1931,7 @@ north40outfitters
 northroprealty
 northshorehealth
 northwesternmedicine
+northwesternmutual
 nostosolutions
 nrma
 numberly
@@ -1970,6 +1973,7 @@ openseat
 openspaceauthority
 openuniversitiesaustralia
 optimalresourcing
+optimizely
 optimumcarecorporationllc
 optiv
 order
@@ -2729,6 +2733,7 @@ vitol
 vitosggmbh
 vitruinternationalexecutiverecruitment
 vivaenergyaustralia
+viviohealth
 vmdcorp
 volksbyte
 volo2

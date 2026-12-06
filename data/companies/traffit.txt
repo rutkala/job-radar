@@ -111,6 +111,7 @@ curiosum
 cwx
 cyber_folks
 cyberfolks
+cyberrescue
 cyfrowe
 daftcode
 damal
@@ -171,6 +172,7 @@ fixit
 flotiq
 foodcare
 foreign
+formastersa
 fuerogames
 funcrafters
 fundacjaocalenie
@@ -257,8 +259,10 @@ irklpl
 it_house
 itcraft
 itech
+ithouse
 itlt
 itperformance
+itprofessionals
 itsf
 itsg
 itsquad
@@ -294,6 +298,7 @@ livekid
 livespace
 lp
 lsj
+luckyyou
 lumicode
 macopedia
 makimo
@@ -410,6 +415,7 @@ rekrutacjadevnet
 rekrutacjadevops
 rekrutacjaonline
 relout
+remodevs
 renapol
 rentalsunited
 restaurators
@@ -512,6 +518,7 @@ tutlo
 uhypoland
 ulamlabs
 unicefpolska
+unimot
 uniwersytetgdanski
 value_finance
 valuefinance
@@ -521,6 +528,7 @@ vercom
 veritasrecruitment
 viercode
 volta
+voss
 vwpoznan
 webtalk
 welove

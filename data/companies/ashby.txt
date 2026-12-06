@@ -25,6 +25,7 @@
 6eec82ac-9713-512d-ac2e-405618935375
 70b51cc4-7f34-5567-92bd-96f354f7439a
 7gen
+7shifts
 80000hours
 805title
 829studios
@@ -32,6 +33,7 @@
 8returns
 8vc
 9-mothers
+957bc158-d4c6-4bd6-aea2-a0dcf9cee4fc
 9fin
 a-place-for-mom
 a-team
@@ -121,6 +123,7 @@ agi-inc
 agi-ince
 agiholdings
 agility
+agon
 agora
 agreen
 agreena
@@ -343,6 +346,7 @@ arcada
 arcade
 arcade-ai
 arcadeai
+arcfront
 arch
 arch-solutions
 archil
@@ -366,6 +370,7 @@ arini
 ario
 arizent
 arketa
+arkoselabs
 arlo
 armadin
 armory
@@ -389,6 +394,7 @@ artificialanalysis
 artisan
 artosai
 artsy
+arxlight-ai
 ascend
 ascend-io
 ascertain
@@ -489,6 +495,7 @@ ava-labs
 avala
 avalanche-foundation
 avalanchefusion
+avallon
 avantos
 avaprotocol
 avarra
@@ -521,6 +528,7 @@ axionray
 axle-careers
 axle-health
 axle-mobility
+axleinsure
 axlora
 ayblehealth
 ayosemi
@@ -562,6 +570,7 @@ bastion
 baton
 batoncorporation
 battle-creek-games
+bay
 bayesianhealth
 beach-bum
 beacon
@@ -627,6 +636,7 @@ biofire
 biograph
 bioptimizers
 biorender
+biorender-inc
 biostate-ai
 bird
 birdie
@@ -647,6 +657,7 @@ bja
 bjak
 bjakcareer
 black-forest-labs
+black-mountain-dynamics
 blackbird-labs-inc
 blackbox-strategies
 blackpoint
@@ -705,7 +716,10 @@ bolt
 bolt-farm
 bolter
 boltwise
+boltz
+bondora
 bonfire
+bonfireanalytics
 bookkeeper360
 boom
 boomandbucket
@@ -715,6 +729,7 @@ boost
 boosters
 boostly
 bootloop
+boredm
 botanictonics
 botcrew
 boulder-care
@@ -766,6 +781,7 @@ brooklyn-health
 brookwood
 browserbase
 brunswick
+bsteuern
 bubble
 buena
 buffer
@@ -1014,10 +1030,12 @@ close
 closetamerica
 closingtheory
 cloud9
+cloudbees
 cloudkitchens
 cloudscaler
 cloudtrucks
 cloudzero
+clouted
 clove
 clover-sonoma
 clubhouse
@@ -1051,6 +1069,7 @@ coframe
 cogent-security
 cognita-imaging
 cognition
+cognito-therapeutics
 cohen-immigration-law
 cohere
 coinflow
@@ -1084,6 +1103,7 @@ commure-athelas
 como
 compa
 company-ai
+companycam
 compass-reg
 compass-surgical-partners
 compiled-health
@@ -1099,6 +1119,7 @@ compoundcontentstudio
 comprehensive
 compresr
 compscience
+compute-desk
 compyl
 comstruct
 comulate
@@ -1151,6 +1172,7 @@ cooper-ai
 coperniq
 copilot
 copilot-money
+coprod
 coral
 coralai
 coram-ai
@@ -1182,6 +1204,7 @@ coursecareers
 courtly
 coval
 covenal
+covera-health
 coverbase
 coverdash
 cow-dao
@@ -1190,6 +1213,7 @@ coworker
 crackenagi
 cradlebio
 craftdocs
+cranston
 craze
 creatify
 creatoriq
@@ -1440,6 +1464,7 @@ drcomfort
 dreamhq
 dreamthree
 dressly
+drivewealth
 drogue
 dropyacht
 droyd
@@ -1532,6 +1557,7 @@ elorian-ai-inc
 elveo
 elyos
 ema
+emagine
 emanate
 embeddable
 embedding-vc
@@ -1552,6 +1578,7 @@ empowerfinance
 enactintelligence
 enclave
 enclosure
+encode-ai
 encord
 endeavor
 endeavorai
@@ -1585,6 +1612,7 @@ epianeuro
 epidemic-sound
 episteme
 epistemix
+epochal
 eppo
 epsilon-health
 equal-ventures
@@ -1696,6 +1724,7 @@ felix
 fella
 fellow
 fellowai
+fence-finance
 fence-masters-inc
 fencer
 fermat
@@ -1743,6 +1772,7 @@ firebirdmusic
 firecrawl
 firetiger
 firewall
+firewallaction
 fireworks
 fireworksai
 first-resonance
@@ -1837,6 +1867,7 @@ fortytwo
 forum-ventures
 forus
 forward
+forwardblue
 found
 foundation
 foundational
@@ -1853,6 +1884,7 @@ foxglove
 fractile
 fractional
 fractional-ai
+fragmentai
 frameai
 framenergy
 frameplay
@@ -1893,6 +1925,7 @@ fundamental
 fundamentalresearchlabs
 fundamentalxr
 fundingcircle
+fundingo
 fundwell
 furiosa-ai
 furo
@@ -1905,6 +1938,7 @@ futrue-neuroscience
 future-find
 futureaudioworkshop
 futurefitai
+futuremedia
 futureworks
 futurice
 fwd-people
@@ -1936,8 +1970,10 @@ gen-trellis
 gendo
 general-context
 general-counsel-ai
+general-flash
 general-medicine
 generalcompute
+generalflash
 generalintelligencecompany
 generalintuition
 generalintuition-medal
@@ -1973,6 +2009,7 @@ getscope
 getshogun
 getsquire
 getting-attention
+getyourguide
 ghost
 giga-energy
 gigaml
@@ -2155,6 +2192,7 @@ hayla
 haystacknews
 hazel
 hcompany
+headout
 headstart
 headway
 healf
@@ -2167,6 +2205,7 @@ healthprogresshub
 healthsherpa
 healthtech-1
 heart-and-soil
+heaviside
 hebbia-ai
 hedge
 hedra
@@ -2186,6 +2225,7 @@ helmguard
 helogen
 helpscout
 helsing
+hen-technologies
 her
 hercules
 herdora
@@ -2213,6 +2253,7 @@ hightouch-inc
 hiive
 hike-medical
 hilberts
+hillclimb
 hims-and-hers
 himsandhers
 hinge-health
@@ -2242,6 +2283,7 @@ homebound
 homemade
 homera-health
 homevision
+hone
 honeybook
 honeydew
 honeyinsurance
@@ -2265,6 +2307,7 @@ howly
 hoxhunt
 hoxtonfarms
 hoyoverse
+hozah
 hqo
 hrs
 hrt
@@ -2274,6 +2317,7 @@ hubstaff
 hud
 hudson-pacific-properties
 hudu
+hughes-company
 hum-ai
 humaans
 human
@@ -2320,10 +2364,12 @@ ibotta
 iceye
 iceye-us-jobs
 icon
+icounter
 iddqd
 ideals
 ideog
 ideogram
+idinsight
 idler
 igaminghunt
 ignite-reading
@@ -2351,6 +2397,7 @@ inceptive
 inchargeone
 incident
 inclined
+inco
 indent
 inductive-automation-llc
 inductive-bio
@@ -2398,6 +2445,8 @@ instinct
 instructure
 insurgrid
 integral
+integral-de
+integrate
 integrationapp
 intelligence
 intelligence-security-laboratories
@@ -2435,6 +2484,7 @@ irissoftwaregroup
 ironcladhq
 irreducible
 irregular
+isaacoperations
 isometric
 ispeedtolead
 italic
@@ -2543,6 +2593,7 @@ katana
 katana-network
 katapult-labs
 kayak
+keebler-health
 keel
 keeling-labs
 keenable
@@ -2573,6 +2624,7 @@ kilocode
 kiloforge
 kimarutalent
 kin
+kindo
 kindred
 kindredmotorworks
 kinetic
@@ -2754,7 +2806,9 @@ lightning
 lightsage
 lightsource
 lightspark
+lightspeed
 lightspeedhq
+lighttable
 lilt
 lilt-corporate
 lilt-production
@@ -2794,6 +2848,7 @@ livekit
 liven
 liveramp-inc
 liveview-technologies
+livex
 livinghr
 llamaindex
 lm-studio
@@ -2858,6 +2913,7 @@ lyra
 lyrahealth
 lyrebird-health
 lyric
+lyzr
 m-kopa
 m13
 m7health
@@ -2948,6 +3004,7 @@ maven
 maven-agi
 maverickbiometals
 mavericks
+mavria
 maxbeauty
 maxhome
 maxima
@@ -2985,6 +3042,7 @@ medsender
 meetmarvin
 meetpace
 megazone
+melio-payments
 meliora-academy
 melius
 melotech
@@ -3077,6 +3135,7 @@ miramace
 mirelo
 mirendil
 miri
+miro
 mirror-physics
 misen
 misfitsandmachines
@@ -3164,6 +3223,7 @@ multiplyai
 multiplymii
 multiverse
 multivmlabs
+mundo-ai
 munich-electrification
 mural
 muralpay
@@ -3211,6 +3271,7 @@ neara
 nebari
 nebulock
 nebuly
+nectar
 nectar-social
 need
 negotiate-ai
@@ -3221,6 +3282,7 @@ nelly
 nelo
 nen
 nen-creative
+neno
 neo-tax
 neocognition
 neofinancial
@@ -3360,6 +3422,7 @@ nylon
 nymbl
 oak
 oakland-feather-river-camp
+oaknorth
 oakslab
 oasiz
 oberst
