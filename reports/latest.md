@@ -1,16 +1,17 @@
 # Job radar, 2026-12-09
 
-**Roles: 5 new, 100 still open. Parallel work: 0 new, 100 still open.**
+**Roles: 6 new, 100 still open. Parallel work: 0 new, 100 still open.**
 
 ## Roles: new today
 
 | Score | Role | Company | Where | Posted | Notes |
 |---|---|---|---|---|---|
-| 80 | [Staff Product Manager - Agentic Activation](https://weworkremotely.com/remote-jobs/6sense-staff-product-manager-agentic-activation?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | 6sense | Remote, Europe or worldwide: Anywhere in the World |  |  |
-| 64 | [Pre-Sales Systems Engineer, Commercial - AL/TN/GA](https://weworkremotely.com/remote-jobs/everpure-pre-sales-systems-engineer-commercial-al-tn-ga?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
-| 64 | [Director, Systems (Presales) Engineering Strategics - FSI - UK](https://weworkremotely.com/remote-jobs/everpure-director-systems-presales-engineering-strategics-fsi-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
-| 63 | [Head of AI Transformation](https://boombit.traffit.com/public/an/9e3628fd1e9a066426eeb39305123b39324e3065?source=career_page) | boombit | Text says remote from Poland or Europe:  | 2026-12-08 |  |
-| 52 | [Paid Media Data & Analytics Manager](https://job-boards.greenhouse.io/comfrt/jobs/4541340009) | comfrt | Remote, region not stated: Remote | 2026-12-08 |  |
+| 64 | [Consulting Pre-Sales Systems Engineer, Strategics - Comcast](https://weworkremotely.com/remote-jobs/everpure-consulting-pre-sales-systems-engineer-strategics-comcast?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
+| 64 | [Business Analyst](https://ensono.com/company/careers/jobs-board/?gh_jid=4762108005) | ensono | Poland, remote: Remote - United Kingdom; Remote – Poland / Remote - United K | 2026-12-09 |  |
+| 54 | [Director, Systems (Presales) Engineering Strategics - FSI - UK](https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-director-systems-presales-engineering-strategics-fsi-uk-254241) | purestorage | Remote, region not stated: Remote |  |  |
+| 49 | [Director, SEO & Behavioral Analytics](https://job-boards.greenhouse.io/velir/jobs/5503883008) | velir | Remote, region not stated: Remote | 2026-12-09 |  |
+| 45 | [Director of Customer Operations & AI Transformation](https://jobs.eu.lever.co/xtb/8e94ce57-35d0-44d3-a233-1b2048678135) | xtb | Poland, office or hybrid: Warsaw, Berlin, Lisboa, Paris, London, Madrid, Bucharest (hy | 2026-12-09 | office days |
+| 45 | [Senior Power BI Developer](https://jobs.smartrecruiters.com/cdprojektred/744000166138629) | cdprojektred | Poland, office or hybrid: Warsaw, Masovian Voivodeship, pl | 2026-12-09 | office days |
 
 ## Parallel work (alongside the current contract): new today
 
@@ -27,6 +28,7 @@ Nothing new today.
 | 80 | [AI Product Owner/Senior Product Owner](https://careers.n-ix.com/jobs/4987405101?gh_jid=4987405101) | nix | Poland, remote mentioned in the text: Poland / Europe, Ukraine | 2026-11-27 |  |
 | 80 | [Data Analytics Manager (m/f/d)](https://jobs.smartrecruiters.com/redcare-pharmacy/744000164317875) | redcare-pharmacy | Text says remote from Poland or Europe: Cologne, de | 2026-11-30 |  |
 | 80 | [Senior Product Manager - Data Product (API & MCP)](https://seranking.com/careers.html/?gh_jid=5405622008) | seranking | Remote, Europe or worldwide: Europe - Remote | 2026-09-30 |  |
+| 80 | [Staff Product Manager - Agentic Activation](https://weworkremotely.com/remote-jobs/6sense-staff-product-manager-agentic-activation?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | 6sense | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 80 | [Workforce Analytics Strategist](https://www.freelancer.com/projects/data-analysis/Workforce-Analytics-Strategist) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  |  |
 | 79 | [Data Analytics & BI Manager](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Poland/Data-Analytics---BI-Manager_JR00041718) | abb | Poland, remote: Remote, Poland, Krakow, Lesser Poland, Poland | 2026-11-26 |  |
 | 79 | [Senior Project Manager, Automation & AI Transformation](https://ensono.com/company/careers/jobs-board/?gh_jid=4760951005) | ensono | Poland, remote: Remote – Poland | 2026-12-07 |  |
@@ -114,12 +116,11 @@ Nothing new today.
 | 64 | [Solutions Architect - Digital Native Business (Geo)](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-geo) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 64 | [Solutions Architect - Digital Native Business (Healthtech)](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-healthtech) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 64 | [Solutions Architect - Retail](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
+| 64 | [Director, Systems (Presales) Engineering Strategics - FSI - UK](https://weworkremotely.com/remote-jobs/everpure-director-systems-presales-engineering-strategics-fsi-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
+| 64 | [Pre-Sales Systems Engineer, Commercial - AL/TN/GA](https://weworkremotely.com/remote-jobs/everpure-pre-sales-systems-engineer-commercial-al-tn-ga?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 64 | [Resident Solution Architect](https://weworkremotely.com/remote-jobs/fivetran-resident-solution-architect) | Fivetran  | Remote, Europe or worldwide: Anywhere in the World |  |  |
+| 63 | [Head of AI Transformation](https://boombit.traffit.com/public/an/9e3628fd1e9a066426eeb39305123b39324e3065?source=career_page) | boombit | Text says remote from Poland or Europe:  | 2026-12-08 |  |
 | 63 | [Sr. Fabric Technical Data Architect - Remote](https://job-boards.greenhouse.io/hermansoncompany/jobs/5461854008) | hermansoncompany | Remote, region not stated: Remote | 2026-12-02 |  |
-| 63 | [Senior AI Solution Architect](https://ttms.traffit.com/public/an/0524b36681fbf4ec19d275632d32ec0d4d7572392b513d3d?source=career_page) | ttms | Location unclear, remote mentioned:  | 2026-11-17 |  |
-| 63 | [Power BI HR Analytics Dashboard](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  |  |
-| 62 | [Senior CJA Consultant (Adobe Analytics to Customer Journey Analytics) (EMEA Only)](https://allshoretalent.recruitee.com/o/senior-cja-consultant-adobe-analytics-to-customer-journey-analytics-emea-only) | allshoretalent | Text says remote from Poland or Europe: Remote job | 2026-11-17 |  |
-| 62 | [Non-Financial Regulatory Reporting Manager](https://job-boards.greenhouse.io/alpaca/jobs/6278317004) | alpaca | Remote, Europe or worldwide: Global - Remote North America / Remote - Global - Anywhere | 2026-12-07 |  |
 
 ## Parallel work: still open
 
@@ -232,25 +233,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 2 | 0 | 0 |  |
-| ashby | 4788 | 3777 | 60298 | 27 | 4 | 0 |  |
-| bamboohr | 12656 | 9864 | 51648 | 24 | 0 | 6 |  |
-| breezy | 3839 | 2762 | 27710 | 1 | 8 | 0 |  |
-| freelancer | 0 | 1 | 59 | 2 | 0 | 0 |  |
-| greenhouse | 11931 | 7746 | 215548 | 98 | 17 | 0 | slowed down 11 times |
-| hackernews | 0 | 1 | 674 | 0 | 0 | 0 |  |
+| ashby | 4788 | 3773 | 60081 | 27 | 8 | 0 |  |
+| bamboohr | 12656 | 9863 | 51679 | 24 | 0 | 6 |  |
+| breezy | 3839 | 2760 | 27556 | 1 | 9 | 0 |  |
+| freelancer | 0 | 1 | 58 | 2 | 0 | 0 |  |
+| greenhouse | 11931 | 7741 | 215906 | 100 | 17 | 0 | slowed down 10 times |
+| hackernews | 0 | 1 | 680 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2536 | 1885 | 64643 | 14 | 2 | 0 |  |
-| lever_eu | 126 | 84 | 3256 | 1 | 1 | 0 |  |
-| personio | 7471 | 3989 | 31468 | 3 | 2 | 0 | slowed down 36 times |
-| pinpoint | 960 | 920 | 17558 | 1 | 0 | 0 |  |
-| recruitee | 4165 | 895 | 13098 | 5 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| remoteok | 0 | 1 | 100 | 2 | 0 | 0 |  |
-| remotive | 0 | 1 | 15 | 0 | 0 | 0 |  |
-| smartrecruiters | 2864 | 2862 | 59389 | 13 | 0 | 0 |  |
-| teamtailor | 3774 | 1265 | 14467 | 0 | 0 | 0 |  |
-| traffit | 554 | 443 | 6282 | 25 | 0 | 0 |  |
-| weworkremotely | 0 | 1 | 100 | 3 | 0 | 0 |  |
-| workable | 7498 | 209 | 2395 | 0 | 20 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2536 | 1885 | 65168 | 14 | 1 | 0 |  |
+| lever_eu | 126 | 84 | 3295 | 2 | 1 | 0 |  |
+| personio | 7471 | 4200 | 33590 | 4 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| pinpoint | 960 | 911 | 17572 | 1 | 9 | 0 |  |
+| recruitee | 4165 | 886 | 19188 | 0 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| remoteok | 0 | 1 | 100 | 3 | 0 | 0 |  |
+| remotive | 0 | 1 | 13 | 0 | 0 | 0 |  |
+| smartrecruiters | 2864 | 2862 | 59377 | 14 | 0 | 0 |  |
+| teamtailor | 3774 | 1265 | 14573 | 0 | 0 | 0 |  |
+| traffit | 554 | 443 | 6307 | 24 | 0 | 0 |  |
+| weworkremotely | 0 | 1 | 100 | 2 | 0 | 0 |  |
+| workable | 7498 | 666 | 23917 | 2 | 28 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | workday | 5268 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
