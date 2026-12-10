@@ -1,14 +1,22 @@
 # Job radar, 2026-12-10
 
-**Roles: 0 new, 100 still open. Parallel work: 0 new, 100 still open.**
+**Roles: 5 new, 100 still open. Parallel work: 1 new, 100 still open.**
 
 ## Roles: new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 65 | [Director, Digital Analytics](https://job-boards.greenhouse.io/pltfrm/jobs/4465577009) | pltfrm | Remote, region not stated: Remote | 2026-12-10 |  |
+| 60 | [Strategic Insights, Director / Sr. Director](https://jobs.ashbyhq.com/newtonx/157a759e-8b45-42d6-8218-71581fdc8ef2) | newtonx | Remote, region not stated: Remote | 2026-12-10 |  |
+| 54 | [Senior Business Analyst](https://apply.workable.com/j/5D4A05AC13) | sedona-digital | Poland, remote: Poland | 2026-12-08 |  |
+| 51 | [Senior Manager, Fraud Analytics, OM, UK/EU](https://www.arbeitnow.co.uk/jobs/companies/tide/senior-manager-fraud-analytics-om-uk-eu-284651) | tide | Location unclear, remote mentioned:  |  |  |
+| 50 | [Analytics Manager, Lifecycle Marketing](https://prizepicks.com/position?gh_jid=8036120003) | prizepicks | Remote, region not stated: Remote | 2026-12-10 |  |
 
 ## Parallel work (alongside the current contract): new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 57 | [Analytics Developer (8-Month Term)](https://npffpn.bamboohr.com/careers/125) | npffpn | Remote, region not stated: (remote) |  | freelance / contract: "contract"; short-term (up to 12 months): "8-month term) / term contract" |
 
 ## Roles: still open
 
@@ -226,25 +234,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 1 | 0 | 0 |  |
-| ashby | 4788 | 3773 | 60023 | 27 | 5 | 0 |  |
-| bamboohr | 12656 | 9862 | 51596 | 23 | 0 | 5 |  |
-| breezy | 3839 | 2758 | 27570 | 1 | 7 | 0 |  |
-| freelancer | 0 | 1 | 56 | 2 | 0 | 0 |  |
-| greenhouse | 11931 | 7734 | 216074 | 100 | 14 | 0 | slowed down 15 times |
-| hackernews | 0 | 1 | 685 | 0 | 0 | 0 |  |
+| ashby | 4788 | 3766 | 59987 | 28 | 11 | 0 |  |
+| bamboohr | 12656 | 9857 | 51667 | 23 | 0 | 8 |  |
+| breezy | 3839 | 2757 | 27532 | 1 | 5 | 0 |  |
+| freelancer | 0 | 1 | 51 | 0 | 0 | 0 |  |
+| greenhouse | 11931 | 7735 | 216014 | 98 | 10 | 0 | slowed down 12 times |
+| hackernews | 0 | 1 | 692 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2536 | 1882 | 64677 | 14 | 4 | 0 |  |
-| lever_eu | 126 | 84 | 3295 | 2 | 1 | 0 |  |
-| personio | 7471 | 3841 | 30170 | 3 | 1 | 0 | slowed down 28 times |
-| pinpoint | 960 | 911 | 17514 | 1 | 9 | 0 |  |
-| recruitee | 4165 | 952 | 16893 | 2 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2536 | 1882 | 64943 | 14 | 3 | 0 |  |
+| lever_eu | 126 | 84 | 3305 | 2 | 0 | 0 |  |
+| personio | 7471 | 4192 | 33896 | 4 | 4 | 0 | slowed down 35 times |
+| pinpoint | 960 | 911 | 17531 | 1 | 9 | 0 |  |
+| recruitee | 4165 | 855 | 14118 | 5 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 3 | 0 | 0 |  |
-| remotive | 0 | 1 | 13 | 0 | 0 | 0 |  |
-| smartrecruiters | 2864 | 2862 | 59352 | 14 | 0 | 0 |  |
-| teamtailor | 3774 | 1265 | 14534 | 0 | 0 | 0 |  |
-| traffit | 554 | 442 | 6297 | 24 | 0 | 1 |  |
-| weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 |  |
-| workable | 7498 | 734 | 25253 | 0 | 27 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| remotive | 0 | 1 | 14 | 0 | 0 | 0 |  |
+| smartrecruiters | 2864 | 2862 | 59383 | 13 | 0 | 0 |  |
+| teamtailor | 3774 | 1263 | 14562 | 0 | 2 | 0 |  |
+| traffit | 554 | 442 | 6299 | 24 | 0 | 1 |  |
+| weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
+| workable | 7498 | 763 | 15972 | 1 | 38 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | workday | 5268 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
