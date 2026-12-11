@@ -1,14 +1,21 @@
 # Job radar, 2026-12-11
 
-**Roles: 0 new, 100 still open. Parallel work: 0 new, 99 still open.**
+**Roles: 4 new, 100 still open. Parallel work: 1 new, 99 still open.**
 
 ## Roles: new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 71 | [Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)](https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Reddit | Remote, Europe or worldwide: Anywhere in the World |  |  |
+| 59 | [Senior Product Manager](https://jobs.ashbyhq.com/vanilla/de3f0434-840e-4671-a1f4-15d4848c6567) | vanilla | Remote, region not stated: Remote | 2026-12-11 |  |
+| 52 | [Web Analytics Lead (GTM / GA4)](https://apply.workable.com/j/41BE0B9F8A) | base-com | Poland, office or hybrid: Warsaw, Masovian Voivodeship, Poland | 2026-12-07 | office days |
+| 45 | [Business Intelligence & Analytics Manager](https://fika.bamboohr.com/careers/128) | fika | Remote, region not stated: (remote) |  |  |
 
 ## Parallel work (alongside the current contract): new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 52 | [Business Intelligence & Analytics Manager](https://fika.bamboohr.com/careers/128) | fika | Remote, region not stated: (remote) |  | freelance / contract: "contractor" |
 
 ## Roles: still open
 
@@ -85,7 +92,7 @@ Nothing new today.
 | 66 | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://weworkremotely.com/remote-jobs/databricks-lead-solutions-architect-generative-ai-emea-emerging-dnb) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 66 | [Senior Sales Engineer, Enterprise](https://weworkremotely.com/remote-jobs/fivetran-senior-sales-engineer-enterprise) | Fivetran  | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 66 | [Business Intelligence Data Architect](https://www.contentstack.com/company/careers/8045018003?gh_jid=8045018003) | contentstack | Remote, Europe or worldwide: Remote - Netherlands or Portgual / Europe | 2026-11-12 |  |
-| 65 | [Media & Insights Manager F/M](https://betclic-group.breezy.hr/p/271f1efc2ad401-media-insights-manager-f-m) | betclic-group | Poland, remote: Warsaw, PL (remote) | 2026-12-03 |  |
+| 65 | [Media & Insights Manager F/M](https://betclic-group.breezy.hr/p/271f1efc2ad401-media-insights-manager-f-m) | betclic-group | Poland, remote: Poland (remote) | 2026-12-11 |  |
 | 65 | [Solutions Architect – Data Analytics](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/Solutions-Architect---Data-Analytics--Remote-_R-140333) | ferguson | Remote, region not stated: Remote | 2026-11-09 |  |
 | 65 | [Growth Product Manager / Uplift](https://job-boards.eu.greenhouse.io/boosta/jobs/5040214101) | boosta | Remote, Europe or worldwide: Remote, Europe; Remote, Ukraine / Remote Global | 2026-11-20 |  |
 | 65 | [Product Manager - Market Data](https://job-boards.greenhouse.io/alpaca/jobs/6207943004) | alpaca | Remote, Europe or worldwide: Remote - Americas / Remote - Global - Anywhere | 2026-09-29 |  |
@@ -224,26 +231,26 @@ Nothing new today.
 | Source | Companies known | Checked today | Jobs read | Matches | Gone | Errors | Note |
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
-| arbeitnow | 0 | 1 | 1500 | 1 | 0 | 0 |  |
-| ashby | 4788 | 3763 | 59972 | 28 | 10 | 0 |  |
-| bamboohr | 12656 | 9857 | 51729 | 23 | 0 | 6 |  |
-| breezy | 3839 | 2755 | 27493 | 1 | 5 | 0 |  |
-| freelancer | 0 | 1 | 46 | 0 | 0 | 0 |  |
-| greenhouse | 11931 | 7727 | 215425 | 98 | 7 | 0 | slowed down 16 times |
-| hackernews | 0 | 1 | 697 | 0 | 0 | 0 |  |
+| arbeitnow | 0 | 1 | 1500 | 0 | 0 | 0 |  |
+| ashby | 4788 | 3763 | 59960 | 27 | 10 | 0 |  |
+| bamboohr | 12656 | 9855 | 51719 | 25 | 0 | 8 |  |
+| breezy | 3839 | 2755 | 26994 | 1 | 3 | 0 |  |
+| freelancer | 0 | 1 | 49 | 0 | 0 | 0 |  |
+| greenhouse | 11931 | 7731 | 215624 | 98 | 6 | 0 | slowed down 12 times |
+| hackernews | 0 | 1 | 700 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2536 | 1878 | 64682 | 14 | 7 | 0 |  |
-| lever_eu | 126 | 84 | 3298 | 2 | 0 | 0 |  |
-| personio | 7471 | 3903 | 30673 | 3 | 1 | 0 | slowed down 33 times |
-| pinpoint | 960 | 905 | 17481 | 1 | 6 | 0 |  |
-| recruitee | 4165 | 951 | 15309 | 0 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| remoteok | 0 | 1 | 100 | 3 | 0 | 0 |  |
-| remotive | 0 | 1 | 14 | 0 | 0 | 0 |  |
-| smartrecruiters | 2864 | 2862 | 59340 | 13 | 0 | 0 |  |
-| teamtailor | 3774 | 1264 | 14434 | 0 | 1 | 0 |  |
-| traffit | 554 | 442 | 6288 | 24 | 0 | 1 |  |
-| weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 712 | 22675 | 1 | 23 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 5268 | 0 | 0 | 0 | 0 | 1 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2536 | 1878 | 63590 | 14 | 4 | 0 |  |
+| lever_eu | 126 | 84 | 3282 | 2 | 0 | 0 |  |
+| personio | 7471 | 4147 | 33717 | 3 | 3 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| pinpoint | 960 | 894 | 17488 | 1 | 17 | 0 |  |
+| recruitee | 4165 | 806 | 16297 | 1 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| remoteok | 0 | 1 | 100 | 1 | 0 | 0 |  |
+| remotive | 0 | 1 | 13 | 0 | 0 | 0 |  |
+| smartrecruiters | 2864 | 2862 | 59337 | 14 | 0 | 0 |  |
+| teamtailor | 3774 | 1264 | 14591 | 0 | 1 | 0 |  |
+| traffit | 554 | 442 | 6319 | 23 | 0 | 0 |  |
+| weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 |  |
+| workable | 7498 | 1533 | 20929 | 2 | 23 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 5268 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
