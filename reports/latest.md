@@ -1,22 +1,14 @@
-# Job radar, 2026-12-10
+# Job radar, 2026-12-11
 
-**Roles: 5 new, 100 still open. Parallel work: 1 new, 100 still open.**
+**Roles: 0 new, 100 still open. Parallel work: 0 new, 99 still open.**
 
 ## Roles: new today
 
-| Score | Role | Company | Where | Posted | Notes |
-|---|---|---|---|---|---|
-| 65 | [Director, Digital Analytics](https://job-boards.greenhouse.io/pltfrm/jobs/4465577009) | pltfrm | Remote, region not stated: Remote | 2026-12-10 |  |
-| 60 | [Strategic Insights, Director / Sr. Director](https://jobs.ashbyhq.com/newtonx/157a759e-8b45-42d6-8218-71581fdc8ef2) | newtonx | Remote, region not stated: Remote | 2026-12-10 |  |
-| 54 | [Senior Business Analyst](https://apply.workable.com/j/5D4A05AC13) | sedona-digital | Poland, remote: Poland | 2026-12-08 |  |
-| 51 | [Senior Manager, Fraud Analytics, OM, UK/EU](https://www.arbeitnow.co.uk/jobs/companies/tide/senior-manager-fraud-analytics-om-uk-eu-284651) | tide | Location unclear, remote mentioned:  |  |  |
-| 50 | [Analytics Manager, Lifecycle Marketing](https://prizepicks.com/position?gh_jid=8036120003) | prizepicks | Remote, region not stated: Remote | 2026-12-10 |  |
+Nothing new today.
 
 ## Parallel work (alongside the current contract): new today
 
-| Score | Role | Company | Where | Posted | Notes |
-|---|---|---|---|---|---|
-| 57 | [Analytics Developer (8-Month Term)](https://npffpn.bamboohr.com/careers/125) | npffpn | Remote, region not stated: (remote) |  | freelance / contract: "contract"; short-term (up to 12 months): "8-month term) / term contract" |
+Nothing new today.
 
 ## Roles: still open
 
@@ -32,7 +24,7 @@
 | 80 | [Staff Product Manager - Agentic Activation](https://weworkremotely.com/remote-jobs/6sense-staff-product-manager-agentic-activation?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | 6sense | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 80 | [Workforce Analytics Strategist](https://www.freelancer.com/projects/data-analysis/Workforce-Analytics-Strategist) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  |  |
 | 79 | [Data Analytics & BI Manager](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Poland/Data-Analytics---BI-Manager_JR00041718) | abb | Poland, remote: Remote, Poland, Krakow, Lesser Poland, Poland | 2026-11-26 |  |
-| 79 | [Senior Project Manager, Automation & AI Transformation](https://ensono.com/company/careers/jobs-board/?gh_jid=4760951005) | ensono | Poland, remote: Remote – Poland | 2026-12-07 |  |
+| 79 | [Senior Project Manager, Automation & AI Transformation](https://ensono.com/company/careers/jobs-board/?gh_jid=4760951005) | ensono | Poland, remote: Remote – Poland | 2026-12-11 |  |
 | 79 | [Data Analytics Consultant (m/f/n)](https://jobs.smartrecruiters.com/inpost/744000162498779) | inpost | Poland, remote: Warszawa, Województwo mazowieckie, pl | 2026-11-19 |  |
 | 77 | [Global Head of Data & Analytics Strategy](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Global-Head-of-Data---Analytics-Strategy_R0143284) | hitachi | Poland, remote mentioned in the text: Krakow, Lesser Poland, Poland, Mannheim, Baden-Wurttemberg,  | 2026-11-25 |  |
 | 77 | [Solutions Engineer I](https://stord.wd503.myworkdayjobs.com/Stord_External_Career/job/ATL1---Atlanta-GA/Solutions-Engineer-I_JR103355-2) | stord | Remote, Europe or worldwide: ATL1 - Atlanta, GA, LAS2 - Las Vegas, NV - W Cheyenne Ave, C | 2026-10-13 |  |
@@ -56,7 +48,6 @@
 | 72 | [Product Owner](https://jobs.ashbyhq.com/b2spin/da9ce2d0-b99a-4d46-b693-348804376619) | b2spin | Poland, remote: Gibraltar Office, Romania, Ukraine, Georgia, Poland, Bulgari | 2026-12-03 |  |
 | 71 | [AI Developer Enablement Lead](https://abcfinancial.wd5.myworkdayjobs.com/ABCFinancialServices/job/Poland/AI-Developer-Enablement-Lead_REQ-1465) | abcfinancial | Poland, remote: Poland (Remote) | 2026-11-12 |  |
 | 71 | [Lead AI Solutions Engineer](https://job-boards.greenhouse.io/exadelinc/jobs/6136156004) | exadelinc | Poland, remote mentioned in the text: Bulgaria, Poland , Romania / Bulgaria, Poland , Romania | 2026-11-27 |  |
-| 71 | [Lead AI Solutions Engineer](https://job-boards.greenhouse.io/externaljobboards/jobs/6138683004) | externaljobboards | Poland, remote mentioned in the text: Bulgaria, Lithuania, Poland , Romania / Bulgaria, Poland , R | 2026-11-26 |  |
 | 71 | [Principal Product Manager - Professional Trading Tools & Experience](https://job-boards.greenhouse.io/okx/jobs/8004117003) | okx | Remote, Europe or worldwide: Remote Roles - EMEA; Sliema, Malta / Remote Roles - EMEA, Sl | 2026-10-07 |  |
 | 71 | [Technology Product Manager - HR Systems](https://jobs.smartrecruiters.com/inpost/744000163412234) | inpost | Poland, office or hybrid: Warszawa, Województwo mazowieckie, pl | 2026-11-24 | office days |
 | 71 | [Senior Forward Deployed Engineer (AI Enablement)](https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Reddit | Remote, Europe or worldwide: Anywhere in the World |  |  |
@@ -98,6 +89,7 @@
 | 65 | [Solutions Architect – Data Analytics](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/Solutions-Architect---Data-Analytics--Remote-_R-140333) | ferguson | Remote, region not stated: Remote | 2026-11-09 |  |
 | 65 | [Growth Product Manager / Uplift](https://job-boards.eu.greenhouse.io/boosta/jobs/5040214101) | boosta | Remote, Europe or worldwide: Remote, Europe; Remote, Ukraine / Remote Global | 2026-11-20 |  |
 | 65 | [Product Manager - Market Data](https://job-boards.greenhouse.io/alpaca/jobs/6207943004) | alpaca | Remote, Europe or worldwide: Remote - Americas / Remote - Global - Anywhere | 2026-09-29 |  |
+| 65 | [Director, Digital Analytics](https://job-boards.greenhouse.io/pltfrm/jobs/4465577009) | pltfrm | Remote, region not stated: Remote | 2026-12-10 |  |
 | 65 | [Head of Analytics](https://jobs.ashbyhq.com/SKELAR/202fceb7-8ecc-42ba-a70d-f3ce561edc21) | skelar | Poland, remote: Any of our Offices (Kyiv / Lviv / Warsaw) | 2026-12-04 |  |
 | 65 | [GTM Technology Product Owner - Quote to Cash](https://jobs.ashbyhq.com/harvey/c440afde-e272-4580-99c5-d11cc4b720cc) | harvey | Remote, region not stated: Remote | 2026-11-18 |  |
 | 65 | [Reporting & ERP Lead](https://jobs.ashbyhq.com/universe/2abe7c63-94fd-47b5-a291-ea9c609daccc) | universe | Poland, remote: Kyiv or Warsaw, Lviv, Remote | 2026-11-20 |  |
@@ -111,7 +103,6 @@
 | 64 | [Senior Product Manager, Data Insights & Analytics](https://job-boards.greenhouse.io/verve/jobs/8902370002) | verve | Text says remote from Poland or Europe: Dublin, Ireland; London, UK / EMEA | 2026-11-06 |  |
 | 64 | [Product Manager](https://jobs.ashbyhq.com/fresnosummit/0d4c1b87-cc00-40ab-b21a-b9d95dbb8157) | fresnosummit | Remote, region not stated: Remote | 2026-12-07 |  |
 | 64 | [AI / ML Consultant](https://jobs.lever.co/crosslaketech/12c592e5-7682-452c-bd3a-3bc73e8353ac) | crosslaketech | Remote, Europe or worldwide: Remote (Europe) (remote) | 2026-09-24 |  |
-| 64 | [BI Product Owner/ Functional Lead of ESG Data Management (Temporary contract)](https://luminorbank.teamtailor.com/jobs/8747750-bi-product-owner-functional-lead-of-esg-data-management-temporary-contract) | luminorbank | Text says remote from Poland or Europe: Tallinn, Estonia , Tallinn, Estonia (hybrid) | 2026-11-16 |  |
 | 64 | [Solutions Architect - Communications, Media, Entertainment and Games](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-communications-media-entertainment-and-games) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 64 | [Solutions Architect - Consumer Packaged Goods (CPG)](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-consumer-packaged-goods-cpg) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 64 | [Solutions Architect - Digital Native Business (DNB)](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-dnb) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
@@ -122,6 +113,7 @@
 | 64 | [Director, Systems (Presales) Engineering Strategics - FSI - UK](https://weworkremotely.com/remote-jobs/everpure-director-systems-presales-engineering-strategics-fsi-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 64 | [Pre-Sales Systems Engineer, Commercial - AL/TN/GA](https://weworkremotely.com/remote-jobs/everpure-pre-sales-systems-engineer-commercial-al-tn-ga?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 64 | [Resident Solution Architect](https://weworkremotely.com/remote-jobs/fivetran-resident-solution-architect) | Fivetran  | Remote, Europe or worldwide: Anywhere in the World |  |  |
+| 63 | [Head of AI Transformation](https://boombit.traffit.com/public/an/9e3628fd1e9a066426eeb39305123b39324e3065?source=career_page) | boombit | Text says remote from Poland or Europe:  | 2026-12-08 |  |
 
 ## Parallel work: still open
 
@@ -151,7 +143,6 @@
 | 75 | [Senior Data Analyst](https://jobs.ashbyhq.com/ruby-labs/b4653a47-cd29-42a6-b923-ebd11133135a) | ruby-labs | Poland, remote: Ukraine, Moldova, Latvia, Albania, North Macedonia, Slovakia | 2026-10-06 | freelance / contract (in text): "independent contractor" |
 | 75 | [Sr. Manager, Analytics & Strategy](https://jobs.ashbyhq.com/zapier/7dd68291-3696-4fd0-a5d0-24ab73d22fff) | zapier | Remote, Europe or worldwide: NAMER, India, European Union, EMEA | 2026-08-26 | audit / assessment: "review sql, inspect a dashboard" |
 | 74 | [Senior Business Analyst](https://job-boards.eu.greenhouse.io/rtbhouse/jobs/5026556101) | rtbhouse | Poland, remote mentioned in the text: Poland | 2026-11-06 | freelance / contract (in text): "b2b contract" |
-| 74 | [Analytics Implementation Consultant](https://job-boards.eu.greenhouse.io/sportygroup/jobs/4933981101) | sportygroup | Remote, Europe or worldwide: Europe - Remote | 2026-09-22 | signal: consultant |
 | 74 | [Consultant, Business Intelligence](https://job-boards.greenhouse.io/apiphani/jobs/5236591007) | apiphani | Remote, region not stated: Remote | 2026-11-09 | part-time: "part-time" |
 | 74 | [Senior Power BI Analytics Engineer – Remote (US)](https://job-boards.greenhouse.io/aspenviewtech/jobs/4414791009) | aspenviewtech | Remote, other timezone, open to people abroad: United States / HQ | 2026-11-07 | other timezone (late-afternoon work): "u.s. business hours" |
 | 74 | [Senior Quantitative Analyst](https://job-boards.greenhouse.io/fschumacherco/jobs/5386985008) | fschumacherco | Text says remote from Poland or Europe: Remote - Greece / 459 | 2026-10-27 | short-term (up to 12 months): "12 month contract" |
@@ -163,14 +154,12 @@
 | 71 | [Senior Manager, Business Intelligence & Analytics](https://job-boards.greenhouse.io/donorbox/jobs/4755039005) | donorbox | Remote, other timezone, open to people abroad: Canada, United States - Remote / United States | 2026-11-23 | other timezone (late-afternoon work): "9am–5pm et" |
 | 71 | [Financial Analyst/ Analityk Finansowy/ Analityczka Finansowa](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/OCONUS-Poland-Krakow/Financial-Analyst--Analityk-Finansowy_R0174495-1) | pae | Poland, office or hybrid: OCONUS-Poland-Krakow | 2026-11-02 | other timezone (late-afternoon work): "overlap with the us"; short-term (up to 12 months): "fixed term" |
 | 70 | [CPT-11784 Amazon & Meta Performance Reporting Virtual Assistant](https://20four7va.breezy.hr/p/582e3620443d-cpt-11784-amazon-meta-performance-reporting-virtual-assistant) | 20four7va | Remote, Europe or worldwide: Worldwide (remote) | 2026-11-19 | part-time: "part-time" |
-| 70 | [Data Analytics Consultant](https://antalpl.traffit.com/public/an/0065a60987622d5c23280b8171234ce8706f36563972493d?source=career_page) | antalpl | Location unclear, remote mentioned:  | 2026-11-26 | signal: consultant |
 | 70 | [Senior Analytics Engineer](https://job-boards.greenhouse.io/imagineworldwide/jobs/4464916009) | imagineworldwide | Remote, Europe or worldwide: Remote / IW - Global | 2026-10-23 | audit / assessment: "review with the director of analytics" |
 | 70 | [Gabriele Consulting Group - Business Analyst/Project Manager](https://job-boards.greenhouse.io/trinityparktalent/jobs/8446743002) | trinityparktalent | Remote, Europe or worldwide: Remote (anywhere in the U.S.) / Remote (Anywhere in U.S.) | 2026-11-09 | part-time: "part-time" |
 | 69 | [Senior Data Architect, Customer & Data](https://bluprintx.teamtailor.com/jobs/8679177-senior-data-architect-customer-data) | bluprintx | Text says remote from Poland or Europe: United Kingdom - Remote, London, United Kingdom (fully) | 2026-11-06 | audit / assessment: "review data models" |
 | 69 | [Analytics Engineer (Remote)](https://boards.greenhouse.io/myriad360/jobs/8925124002?gh_jid=8925124002) | myriad360 | Remote, Europe or worldwide: Remote - International / Remote - International (Contractor) | 2026-12-09 | other timezone (late-afternoon work): "eastern hours" |
 | 69 | [Analyst (Paid Social)](https://job-boards.greenhouse.io/tubescience52/jobs/5192628007) | tubescience52 | Remote, Europe or worldwide: International Remote | 2026-08-21 | other timezone (late-afternoon work): "pacific time zone" |
 | 69 | [Sr. Distribution Financial Analyst – Operational Finance & BI Reporting (K/M/X)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Warsaw-Poland/Sr-Distribution-Financial-Analyst---Operational-Finance---BI-Reporting--w-m-d-_R-0157493) | levistraussandco | Poland, office or hybrid: Warsaw, Poland | 2026-11-18 | part-time: "part time" |
-| 69 | [BI Product Owner/ Functional Lead of ESG Data Management (Temporary contract)](https://luminorbank.teamtailor.com/jobs/8747750-bi-product-owner-functional-lead-of-esg-data-management-temporary-contract) | luminorbank | Text says remote from Poland or Europe: Tallinn, Estonia , Tallinn, Estonia (hybrid) | 2026-11-16 | signal: temporary |
 | 69 | [Endpoint Protection Databricks Analyst](https://mindboxgroup.traffit.com/public/an/c23877b77da4789e1e1deb544ccedc706d41416468413d3d?source=career_page) | mindboxgroup | Location unclear, remote mentioned:  | 2026-10-30 | audit / assessment: "audit analytics" |
 | 68 | [Senior Data Analyst](https://jobicy.com/jobs/143979-senior-data-analyst-4) | Ruby Labs | Remote, Europe or worldwide: Europe | 2026-11-23 | freelance / contract (in text): "independent contractor" |
 | 68 | [Data Analytics Engineer](https://jobs.ashbyhq.com/ruby-labs/5fb76187-efa5-486d-8ceb-5309ac0fefd4) | ruby-labs | Remote, Europe or worldwide: European Union, Ukraine | 2026-11-03 | freelance / contract (in text): "independent contractor" |
@@ -197,12 +186,10 @@
 | 62 | [Contract Analyst](https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Contract-Analyst_R0008618) | premierinc | Remote, region not stated: Remote | 2026-11-24 | part-time: "part-time"; freelance / contract: "contract" |
 | 61 | [PowerBI Developer](https://ambiscale.traffit.com/public/an/c351c4f43b93abbc325a9aed5d517d7b3177673d?source=career_page) | ambiscale | Poland, office or hybrid: Wrocław, Polska | 2026-11-13 | freelance / contract (in text): "b2b contract" |
 | 61 | [Data Product Lead - Fintech Engineering (m/f/n)](https://jobs.smartrecruiters.com/inpost/744000162499079) | inpost | Poland, office or hybrid: Warszawa / Kraków, pl | 2026-11-19 | freelance / contract (in text): "b2b contract" |
-| 60 | [People Analytics & Transformation Consultant](https://apply.workable.com/j/F0C3D7F035) | helprise-1 | Poland, office or hybrid: Warsaw, Masovian Voivodeship, Poland | 2026-10-07 | signal: consultant; may require German |
 | 60 | [Data Governance & Access Control Consultant (Microsoft Fabric)](https://billigence.bamboohr.com/careers/687) | billigence | Remote, region not stated: (remote) |  | freelance / contract: "contractor" |
 | 60 | [Mexico Consumer Insights Partner Needed - 30/11/2026 02:07 EST](https://www.freelancer.com/projects/competitor-analysis/Mexico-Consumer-Insights-Partner-Needed) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | part-time: "part-time"; freelance / contract: "freelance"; freelance / contract (in text): "freelancer"; may require Spanish |
 | 60 | [Data Analyst](https://www.talkspace.com/careers/job?gh_jid=6214066004) | talkspace | Remote, other timezone, open to people abroad: New York, NY (Remote) / Talkspace | 2026-11-24 | other timezone (late-afternoon work): "eastern hours" |
 | 59 | [Business Intelligence Analyst Lead (Medicare)](https://geisinger.wd5.myworkdayjobs.com/GeisingerExternal/job/Work-from-Home/Business-Intelligence-Analyst-Lead--Medicare-_R-07236) | geisinger | Remote, region not stated: Work from Home | 2026-09-21 | part-time: "part time" |
-| 59 | [Data Governance / Business Analyst Consultant](https://job-boards.greenhouse.io/xebiacee/jobs/6230709004) | xebiacee | Poland, office or hybrid: Poland / XCEE | 2026-11-16 | signal: consultant |
 | 59 | [Sr. Project Controls Analyst](https://senecaholdings.com/jobs/?gh_jid=4755002005) | shinvestmentsllc | Remote, region not stated: Remote | 2026-11-20 | part-time: "30 hours a week" |
 | 57 | [Accountant / Financial Analyst](https://acg.wd1.myworkdayjobs.com/Careers/job/Accountant---Financial-Analyst_JR17279) | acg | Remote, region not stated: (Remote) | 2026-11-13 | part-time: "part-time" |
 | 57 | [Fund Reporting Analyst](https://boards.greenhouse.io/point72/jobs/8780031002?gh_jid=8780031002) | point72 | Poland, office or hybrid: Warsaw / Poland | 2026-11-25 | fractional / interim: "interim" |
@@ -211,6 +198,7 @@
 | 57 | [Therapeutic Analytics Lead, Clinical Trial Strategy](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Warsaw-Poland/Therapeutic-Analytics-Lead--Clinical-Trial-Strategy_R1576862) | iqvia | Poland, office or hybrid: Warsaw, Poland | 2026-10-28 | part-time: "part-time" |
 | 57 | [Lead Instructor: Data Analytics (Somali speaking)](https://job-boards.greenhouse.io/correlationone/jobs/6240917004) | correlationone | Remote, region not stated: Remote | 2026-11-09 | freelance / contract (in text): "freelance"; audit / assessment: "review and assess remote analytics"; may require Arabic |
 | 57 | [Data Analyst, Commercial Analytics](https://jobs.ashbyhq.com/virtahealth/299542f8-4476-448d-883d-df8bbff5e252) | virtahealth | Remote, region not stated: Remote | 2026-11-13 | audit / assessment: "review existing client reports" |
+| 57 | [Analytics Developer (8-Month Term)](https://npffpn.bamboohr.com/careers/125) | npffpn | Remote, region not stated: (remote) |  | freelance / contract: "contract"; short-term (up to 12 months): "8-month term) / term contract" |
 | 57 | [Data Product Owner (12-month contract)](https://triggerise.bamboohr.com/careers/714) | triggerise | Remote, region not stated: (remote) |  | freelance / contract: "contract"; short-term (up to 12 months): "12-month contract" |
 | 57 | [Senior Reimbursement Analyst- Regulatory and Reporting](https://wvumedicine.wd1.myworkdayjobs.com/WVUH/job/Remote/Senior-Reimbursement-Analyst--Regulatory-and-Reporting_JR26-46584) | wvumedicine | Remote, region not stated: Remote | 2026-11-11 | audit / assessment: "audits/reviews of these reports" |
 | 56 | [HR Data Project - Product Owner / Business analyst](https://jobs.lever.co/margo-group/1c6deb27-c035-4540-bcf3-09a796443536) | margo-group | Poland, office or hybrid: Warsaw (hybrid) | 2026-09-28 | freelance / contract: "contract" |
@@ -227,6 +215,9 @@
 | 52 | [Data & Analytics Consultant](https://higherdigital.bamboohr.com/careers/62) | higherdigital | Remote, region not stated: (remote) |  | freelance / contract: "contractor" |
 | 52 | [Senior Software Engineer in Data Analytics and AI](https://keepertechnologysolutions.bamboohr.com/careers/143) | keepertechnologysolutions | Remote, region not stated: (remote) |  | freelance / contract: "contractor" |
 | 52 | [Head of BI & Analytics](https://stellartech.bamboohr.com/careers/205) | stellartech | Remote, region not stated: (remote) |  | freelance / contract: "contractor" |
+| 52 | [BI Developer (Remote)](https://torrero.bamboohr.com/careers/420) | torrero | Remote, region not stated: (remote) |  | freelance / contract: "contractor" |
+| 51 | [Multi-Solution Architect (Adobe Analytics to Customer Journey Analytics) (EMEA Only)](https://allshoretalent.recruitee.com/o/multi-solution-architect-adobe-analytics-to-customer-journey-analytics-emea-only) | allshoretalent | Text says remote from Poland or Europe: Remote job | 2026-11-17 | freelance / contract: "contract"; freelance / contract (in text): "contract role"; may require German |
+| 49 | [Data Architect (Adobe Analytics to Customer Journey Analytics) (EMEA Only)](https://allshoretalent.recruitee.com/o/data-architect-adobe-analytics-to-customer-journey-analytics-emea-only) | allshoretalent | Text says remote from Poland or Europe: Remote job | 2026-11-17 | freelance / contract: "contract"; freelance / contract (in text): "contract role"; may require German |
 
 ## What was read
 
@@ -234,25 +225,25 @@
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 1 | 0 | 0 |  |
-| ashby | 4788 | 3766 | 59987 | 28 | 11 | 0 |  |
-| bamboohr | 12656 | 9857 | 51667 | 23 | 0 | 8 |  |
-| breezy | 3839 | 2757 | 27532 | 1 | 5 | 0 |  |
-| freelancer | 0 | 1 | 51 | 0 | 0 | 0 |  |
-| greenhouse | 11931 | 7735 | 216014 | 98 | 10 | 0 | slowed down 12 times |
-| hackernews | 0 | 1 | 692 | 0 | 0 | 0 |  |
+| ashby | 4788 | 3763 | 59972 | 28 | 10 | 0 |  |
+| bamboohr | 12656 | 9857 | 51729 | 23 | 0 | 6 |  |
+| breezy | 3839 | 2755 | 27493 | 1 | 5 | 0 |  |
+| freelancer | 0 | 1 | 46 | 0 | 0 | 0 |  |
+| greenhouse | 11931 | 7727 | 215425 | 98 | 7 | 0 | slowed down 16 times |
+| hackernews | 0 | 1 | 697 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2536 | 1882 | 64943 | 14 | 3 | 0 |  |
-| lever_eu | 126 | 84 | 3305 | 2 | 0 | 0 |  |
-| personio | 7471 | 4192 | 33896 | 4 | 4 | 0 | slowed down 35 times |
-| pinpoint | 960 | 911 | 17531 | 1 | 9 | 0 |  |
-| recruitee | 4165 | 855 | 14118 | 5 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2536 | 1878 | 64682 | 14 | 7 | 0 |  |
+| lever_eu | 126 | 84 | 3298 | 2 | 0 | 0 |  |
+| personio | 7471 | 3903 | 30673 | 3 | 1 | 0 | slowed down 33 times |
+| pinpoint | 960 | 905 | 17481 | 1 | 6 | 0 |  |
+| recruitee | 4165 | 951 | 15309 | 0 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 3 | 0 | 0 |  |
 | remotive | 0 | 1 | 14 | 0 | 0 | 0 |  |
-| smartrecruiters | 2864 | 2862 | 59383 | 13 | 0 | 0 |  |
-| teamtailor | 3774 | 1263 | 14562 | 0 | 2 | 0 |  |
-| traffit | 554 | 442 | 6299 | 24 | 0 | 1 |  |
+| smartrecruiters | 2864 | 2862 | 59340 | 13 | 0 | 0 |  |
+| teamtailor | 3774 | 1264 | 14434 | 0 | 1 | 0 |  |
+| traffit | 554 | 442 | 6288 | 24 | 0 | 1 |  |
 | weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 763 | 15972 | 1 | 38 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 5268 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 712 | 22675 | 1 | 23 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 5268 | 0 | 0 | 0 | 0 | 1 | asked to slow down 40 times; the rest waits for the next run |
