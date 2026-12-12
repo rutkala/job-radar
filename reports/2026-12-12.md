@@ -1,18 +1,17 @@
 # Job radar, 2026-12-12
 
-**Roles: 3 new, 100 still open. Parallel work: 0 new, 68 still open.**
+**Roles: 0 new, 100 still open. Parallel work: 2 new, 68 still open.**
 
 ## Roles: new today
 
-| Score | Role | Company | Where | Posted | Notes |
-|---|---|---|---|---|---|
-| 64 | [Business Product Owner - Poland](https://globalwindservice.recruitee.com/o/business-product-owner-poland) | globalwindservice | Poland, office or hybrid: Szczecin, Zachodniopomorskie, Poland | 2026-12-10 | office days |
-| 61 | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002) | databricks | Text says remote from Poland or Europe: Remote - United Kingdom / London, United Kingdom | 2026-12-04 |  |
-| 45 | [Senior Solutions Architect - (Real-Time Analytics Specialist)](https://www.arbeitnow.co.uk/jobs/companies/mongodb/senior-solutions-architect-real-time-analytics-specialist-312611) | mongodb | Location unclear, remote mentioned:  |  |  |
+Nothing new today.
 
 ## Parallel work (alongside the current contract): new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 91 | [GCP Data Architect - freelance](https://jobicy.com/jobs/168607-gcp-data-architect-freelance) | Lingaro | Poland, remote: Poland | 2026-12-12 | freelance / contract: "freelance" |
+| 60 | [Senior Microsoft Fabric Data Engineer](https://abstra.bamboohr.com/careers/153) | abstra | Remote, region not stated: (remote) |  | freelance / contract: "contractor" |
 
 ## Roles: still open
 
@@ -98,6 +97,7 @@ Nothing new today.
 | 65 | [Pricing Product Owner (f/m/n)](https://jobs.smartrecruiters.com/inpost/744000163879091) | inpost | Poland, office or hybrid: Warszawa, Województwo mazowieckie, pl | 2026-11-26 | office days |
 | 65 | [Staff Product Manager](https://www.cognism.com/careers?gh_jid=5057018101#open_roles) | cognism | Poland, office or hybrid: Warsaw | 2026-12-03 | office days |
 | 64 | [Business Analyst](https://ensono.com/company/careers/jobs-board/?gh_jid=4762108005) | ensono | Poland, remote: Remote - United Kingdom; Remote – Poland / Remote - United K | 2026-12-09 |  |
+| 64 | [Business Product Owner - Poland](https://globalwindservice.recruitee.com/o/business-product-owner-poland) | globalwindservice | Poland, office or hybrid: Szczecin, Zachodniopomorskie, Poland | 2026-12-10 | office days |
 | 64 | [Solutions Architect Deployment Strategist](https://job-boards.greenhouse.io/planetlabs/jobs/7377994) | planetlabs | Remote, Europe or worldwide: Abu Dhabi, UAE / EMEA, Remote | 2026-11-25 |  |
 | 64 | [Senior Product Manager, Data Insights & Analytics](https://job-boards.greenhouse.io/verve/jobs/8902370002) | verve | Text says remote from Poland or Europe: Dublin, Ireland; London, UK / EMEA | 2026-11-06 |  |
 | 64 | [Product Manager](https://jobs.ashbyhq.com/fresnosummit/0d4c1b87-cc00-40ab-b21a-b9d95dbb8157) | fresnosummit | Remote, region not stated: Remote | 2026-12-07 |  |
@@ -117,7 +117,6 @@ Nothing new today.
 | 63 | [Power BI HR Analytics Dashboard](https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  |  |
 | 62 | [Senior CJA Consultant (Adobe Analytics to Customer Journey Analytics) (EMEA Only)](https://allshoretalent.recruitee.com/o/senior-cja-consultant-adobe-analytics-to-customer-journey-analytics-emea-only) | allshoretalent | Text says remote from Poland or Europe: Remote job | 2026-11-17 |  |
 | 62 | [Non-Financial Regulatory Reporting Manager](https://job-boards.greenhouse.io/alpaca/jobs/6278317004) | alpaca | Remote, Europe or worldwide: Global - Remote North America / Remote - Global - Anywhere | 2026-12-07 |  |
-| 62 | [Senior Technical Solutions Engineer](https://job-boards.greenhouse.io/braze/jobs/8222735) | braze | Text says remote from Poland or Europe: London | 2026-11-20 |  |
 
 ## Parallel work: still open
 
@@ -198,25 +197,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 1 | 0 | 0 |  |
-| ashby | 4788 | 3761 | 59969 | 27 | 5 | 0 |  |
-| bamboohr | 12656 | 9855 | 51737 | 25 | 0 | 3 |  |
-| breezy | 3839 | 2754 | 27010 | 1 | 3 | 0 |  |
-| freelancer | 0 | 1 | 49 | 0 | 0 | 0 |  |
-| greenhouse | 11931 | 7729 | 215817 | 98 | 5 | 0 | slowed down 13 times |
-| hackernews | 0 | 1 | 702 | 0 | 0 | 0 |  |
+| ashby | 4788 | 3761 | 59981 | 27 | 2 | 0 |  |
+| bamboohr | 12656 | 9853 | 51726 | 26 | 0 | 4 |  |
+| breezy | 3839 | 2754 | 27013 | 1 | 1 | 0 |  |
+| freelancer | 0 | 1 | 48 | 0 | 0 | 0 |  |
+| greenhouse | 11931 | 7733 | 215753 | 98 | 1 | 0 | slowed down 9 times |
+| hackernews | 0 | 1 | 703 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
-| jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
+| jobicy | 0 | 1 | 200 | 2 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2536 | 1878 | 63422 | 14 | 4 | 0 |  |
+| lever | 2536 | 1878 | 63411 | 14 | 0 | 0 |  |
 | lever_eu | 126 | 84 | 3270 | 2 | 0 | 0 |  |
-| personio | 7471 | 3949 | 31082 | 2 | 1 | 0 | slowed down 30 times |
-| pinpoint | 960 | 887 | 17385 | 1 | 24 | 0 |  |
-| recruitee | 4165 | 897 | 15704 | 6 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| personio | 7471 | 4405 | 35287 | 3 | 3 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| pinpoint | 960 | 884 | 17385 | 1 | 21 | 0 |  |
+| recruitee | 4165 | 742 | 12490 | 1 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 1 | 0 | 0 |  |
-| remotive | 0 | 1 | 13 | 0 | 0 | 0 |  |
-| smartrecruiters | 2864 | 2862 | 59294 | 14 | 0 | 0 |  |
-| teamtailor | 3774 | 1264 | 14570 | 0 | 1 | 0 |  |
+| remotive | 0 | 1 | 12 | 0 | 0 | 0 |  |
+| smartrecruiters | 2864 | 2862 | 59285 | 14 | 0 | 0 |  |
+| teamtailor | 3774 | 1264 | 14571 | 0 | 0 | 0 |  |
 | traffit | 554 | 442 | 6325 | 23 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 |  |
-| workable | 7498 | 342 | 2680 | 0 | 24 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 5268 | 0 | 0 | 0 | 0 | 2 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 534 | 9569 | 0 | 22 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 5268 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
