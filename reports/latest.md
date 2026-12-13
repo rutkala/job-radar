@@ -1,10 +1,12 @@
 # Job radar, 2026-12-13
 
-**Roles: 0 new, 100 still open. Parallel work: 0 new, 62 still open.**
+**Roles: 1 new, 100 still open. Parallel work: 0 new, 62 still open.**
 
 ## Roles: new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 66 | [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Dropbox | Remote, Europe or worldwide: Anywhere in the World |  |  |
 
 ## Parallel work (alongside the current contract): new today
 
@@ -188,25 +190,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 1 | 0 | 0 |  |
-| ashby | 4788 | 3761 | 59980 | 27 | 2 | 0 |  |
-| bamboohr | 12656 | 9853 | 51728 | 26 | 0 | 2 |  |
-| breezy | 3839 | 2754 | 27011 | 1 | 1 | 0 |  |
-| freelancer | 0 | 1 | 49 | 0 | 0 | 0 |  |
-| greenhouse | 11931 | 7722 | 215650 | 97 | 8 | 0 | slowed down 13 times |
-| hackernews | 0 | 1 | 703 | 0 | 0 | 0 |  |
+| ashby | 4833 | 3800 | 61535 | 27 | 6 | 0 |  |
+| bamboohr | 12656 | 9848 | 51707 | 26 | 0 | 7 |  |
+| breezy | 3848 | 2762 | 26964 | 1 | 1 | 0 |  |
+| freelancer | 0 | 1 | 50 | 0 | 0 | 0 |  |
+| greenhouse | 11931 | 7728 | 215932 | 97 | 6 | 0 | slowed down 8 times |
+| hackernews | 0 | 1 | 702 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 2 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2536 | 1878 | 63132 | 14 | 0 | 0 |  |
-| lever_eu | 126 | 84 | 3270 | 2 | 0 | 0 |  |
-| personio | 7471 | 4034 | 32376 | 2 | 2 | 0 | slowed down 30 times |
-| pinpoint | 960 | 884 | 17379 | 1 | 10 | 0 |  |
-| recruitee | 4165 | 904 | 16000 | 0 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2537 | 1879 | 63141 | 14 | 0 | 0 |  |
+| lever_eu | 126 | 84 | 3264 | 2 | 0 | 0 |  |
+| personio | 7471 | 4484 | 35762 | 3 | 1 | 0 | slowed down 35 times |
+| pinpoint | 964 | 886 | 17452 | 1 | 5 | 0 |  |
+| recruitee | 4173 | 1105 | 18283 | 7 | 5 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 12 | 0 | 0 | 0 |  |
-| smartrecruiters | 2864 | 2862 | 59263 | 14 | 0 | 0 |  |
-| teamtailor | 3774 | 1264 | 14570 | 0 | 0 | 0 |  |
+| smartrecruiters | 2881 | 2879 | 59338 | 14 | 0 | 0 |  |
+| teamtailor | 3804 | 1290 | 15033 | 0 | 4 | 0 |  |
 | traffit | 554 | 442 | 6321 | 23 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 |  |
-| workable | 7498 | 325 | 6602 | 0 | 20 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 5268 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 605 | 7200 | 2 | 33 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 5271 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
