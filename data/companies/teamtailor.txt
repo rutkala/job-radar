@@ -51,6 +51,7 @@ accrease
 aceve
 aclin
 acm-rcd
+acme
 acorngroup
 acquisition
 actemium
@@ -107,9 +108,11 @@ aggregateindustries
 agidens
 agilarbetskraft
 agiledayoy
+agilelab
 agileretail
 agimamanagementab
 agio
+agitosverige
 agoravita-1729869314
 agreat
 agroindustriallaredo
@@ -236,6 +239,7 @@ antaretechnology-1748341798
 antarosmedical
 anthonynolan
 anthonynolan-1632493533
+antininfrastructurepartners-1655458195
 anzet
 aowallmansgroup
 apirestauration
@@ -246,6 +250,7 @@ apollomechanical
 apotea
 appliedcomputing
 applusgroup
+apprentifygroup
 approvalmax
 appsfactory
 appsilon-1739358905
@@ -339,6 +344,7 @@ atdomco-1739192595
 atecna
 ateme
 atentel
+athletic
 athleticwork
 atlantiqueautomatismesincendie
 atlasassistants
@@ -359,6 +365,7 @@ auctionet-uppsala-auktionskammare
 audencia
 audiencecollective
 audigny
+auguste-academie
 aukera
 aulaenergy
 aunamexico
@@ -377,6 +384,7 @@ automationsteknik
 autorolaaustria
 autorolafrance
 autorolanetherlands
+autorolaturkey
 autosafetycenter
 autouncle
 autovex
@@ -498,6 +506,7 @@ bespokepixel
 bestcaravanoy
 betalo
 betc
+betcfullsix
 betdexlabs
 betriebsarztserviceholdinggmbh
 betterbusiness
@@ -823,6 +832,7 @@ ciscountriesknaufgypsumeasterneurop
 citysjukhuset
 cityzmedia
 civica-1747175992
+civitatis
 cke
 ckw
 claimscarbon
@@ -876,6 +886,7 @@ cognizone-1713949420
 coincover
 coingaminggroup
 coinpoker
+coinscrap-1740146024
 coldculture
 coligoab
 collabinc
@@ -937,6 +948,7 @@ convertros
 convotisiberia
 coody
 coolike
+cooltra
 copenhagencapacity
 copenhagenoptimization
 corio
@@ -1106,6 +1118,7 @@ direccionahr-demo
 directio
 directmedics
 discover
+districom
 distrokid
 dittmarindrenius
 divinemenciel-1738225598
@@ -1339,6 +1352,7 @@ eskeritalia
 eskerltd
 eskermalaysia
 eskersoftwaregmbh
+eskimi
 espacevie
 essec
 essenciel
@@ -1394,6 +1408,7 @@ exploreequity-1691658744
 exposant3
 expressprint-1618233852
 ext
+externalia-1749745260
 eyesandmorebelgiebv
 eyesandmoregmbh-1681220218
 eyesandmoreosterreichgmbh
@@ -1526,6 +1541,7 @@ forterrofrance
 fortgarryindustries
 forthstar
 forthstar-1737387207
+fortis
 fortnoxab
 fortrayglobalservices
 forumvolontarbyran
@@ -1907,6 +1923,7 @@ homecall
 homeexchange
 homefurnishingnordic
 homegate
+homeloop-1721128894
 homemaker-1
 hometowntireservice
 hometree-1690194722
@@ -1998,6 +2015,7 @@ ictech-1745412187
 ictnordics
 ictsweden
 idax
+idealista
 idekosuomi
 idrehimmelfjall
 idunindustri
@@ -2054,6 +2072,7 @@ indiska-1675241329
 indoorgroup
 industrade-1720804743
 indy
+inexcogroupe-1712242485
 influence
 influencepeopleswedenab
 influencer
@@ -2135,6 +2154,7 @@ iqm
 irai
 irfid-1748962415
 irisolaris-1732788318
+ironhackers
 irsa
 isaac
 isales
@@ -2220,6 +2240,7 @@ jumbointeractive-1737684779
 jungheinrich
 jungpartner-demo
 junipertraining
+jupiterpower
 justergroupab
 jusubrothers
 jvalle
@@ -2396,6 +2417,7 @@ leaseweb
 ledasnyggtab
 leetify
 legalplace
+legalplace-comptaplace
 legendz
 legl-1684858710
 legohouseas
@@ -2460,6 +2482,7 @@ lindstromsondenab
 lindvallenrestaurangeraktiebolag
 linear-1659936555
 lineten
+lingokids
 linical
 lipariconsulting
 liquidswords
@@ -2955,10 +2978,12 @@ nuvianordic
 nyeogklokehoder
 nym
 nymollabruk
+nzcd
 nzmecareer
 oacfinlandoy
 oakconsulting
 oatly
+obicamozzarellabar
 obriolimited
 obsocs-1747033897
 obsocs-1747033897-olympic-broadcasting-services
@@ -3029,6 +3054,7 @@ operagroup
 operanorway
 operaria
 operatorspartner
+opinov8
 opisto
 opito
 opplandelektro
@@ -3074,12 +3100,14 @@ outfitterygmbh
 outsideclinic
 owlco
 ox8-cf
+oxand
 oxemarine
 oxera
 oxfamsolidarite
 oxfordautomotive
 oxya
 oyvind-1736940951
+paack
 paddington-robotics
 palaceforlifefoundation
 palmaraltamira
@@ -3120,6 +3148,7 @@ patrowl-1708531966
 paubearnhabitat
 paxfrance
 paydensltd
+payfit
 payplug
 payruleab
 paysend
@@ -3188,6 +3217,7 @@ playactivate
 playagames
 playerunknownproductions-1730802361
 playngo
+playplay
 plazy-1663864081
 plenitudeconsulting
 plett

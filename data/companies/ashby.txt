@@ -41,6 +41,7 @@ a16z
 a16z-new-media
 a37
 aacigroup
+aarden
 aaron-school
 aaru
 abacum
@@ -87,6 +88,7 @@ adaptive-ml
 adaptivesecurity
 adapty-io
 adaptyv
+adclear
 addi
 additiveai
 adelphi-ai
@@ -131,6 +133,7 @@ agrigistics
 agzen
 aiand
 aibidia
+aic
 aida
 aidigest
 aidkit
@@ -225,6 +228,7 @@ amari
 amber
 ambiencehealthcare
 ambiencehealthcaredeepscribeai
+amboras
 amboss
 ambral
 ambrook
@@ -253,6 +257,7 @@ amplify
 amplitude
 amplo
 anagram
+analog
 anam
 anara
 anatomy-financial
@@ -262,6 +267,7 @@ andel
 andela
 andera
 andercore
+andi
 ando
 andotechnologies
 andromeda
@@ -312,6 +318,7 @@ apify
 apiphany
 aplazo
 apolink
+apollo
 apollo-graphql
 apollo-information-systems
 appfolio
@@ -366,6 +373,7 @@ argolabs
 argon-ai
 argus
 aries
+ariesglobal
 arini
 ario
 arizent
@@ -616,6 +624,7 @@ betterup
 bevel
 beyondmath
 beyondreachlabs
+beyondsoft
 beyondsports
 bhblasted
 bicara-therapeutics
@@ -748,6 +757,7 @@ brale
 branchinsurance
 branchlab
 brandlight
+brandnew
 bratte
 bravehealth
 breadboard
@@ -1003,6 +1013,7 @@ clasp
 clasp-group
 classavo
 classdojo
+classpass
 claylabs
 clean-nutraceuticals
 clearalpha
@@ -1091,9 +1102,11 @@ comity
 comm
 commandbar
 commit
+commodityai
 common-fund
 commonroom
 commons
+commonsense
 commonware
 commsor
 community-preservation-corporation
@@ -1275,6 +1288,7 @@ cytix
 cyvl
 d-matrix
 d2iq
+d3b69a6c-b52e-4555-84d1-6d35dc02cdee
 dahlia-labs
 dailypay
 dakota
@@ -1312,6 +1326,7 @@ daydream
 daydream-ai
 daydreamlive
 dayhoff-labs
+dayshape
 dcblox
 dclimate
 ddn
@@ -1384,6 +1399,7 @@ devsavant
 dewarmte
 dex
 dexmate
+dext-careers
 dfd001cc-f1d3-494c-a350-b14cfef0f0e1
 dgpt
 di-ati
@@ -1395,6 +1411,7 @@ dicefm
 didask
 didero
 diffit
+digacore
 digg
 digichem
 diligencesquared
@@ -1407,9 +1424,11 @@ dipper
 directive
 director
 discern
+disco
 discovery-loop
 dispatch
 displai
+distance
 distill
 distributed-spectrum
 distributor-wire-cable
@@ -1421,6 +1440,7 @@ dittoai
 diversified-botanics
 divineresearch
 dlc-inc
+dnsfilter
 docebo
 docker
 docplanner
@@ -1433,6 +1453,7 @@ doctoralia-spain
 doctronic
 doe
 doinstruct
+doit
 doji
 doktortakvimi
 dolarapp
@@ -1493,6 +1514,7 @@ e-source
 e2b
 e6data
 eagle
+earlybirdvc
 earnbetter
 earnedwealth
 earth
@@ -1570,6 +1592,7 @@ emergence-capital-partners
 emidat
 emora-health
 empathic
+empathy
 empirical
 empirical-security
 empora
@@ -1724,6 +1747,7 @@ felix
 fella
 fellow
 fellowai
+fellowproducts
 fence-finance
 fence-masters-inc
 fencer
@@ -1735,6 +1759,7 @@ ferocia
 ferovinum
 ferryhealth
 fetch-pet-health
+ff9aed0a-282f-436c-9e4b-9dfb235f822c
 ffg
 fhiaremodeling
 fidamy
@@ -1748,6 +1773,7 @@ filed
 filigran
 filmhub
 fin
+finagra
 finalis
 finally
 finalroundai
@@ -1807,6 +1833,7 @@ flex-living
 flexspace
 flick
 flink
+flinn
 flint
 flipper
 flipsidecrypto
@@ -1829,6 +1856,7 @@ fluidstack
 flutterflow
 flux
 flux-computing
+fmjobs
 fnatic
 fnfm
 focal
@@ -1943,6 +1971,7 @@ futureworks
 futurice
 fwd-people
 fyno
+fyst
 fyxer
 g2
 g2i
@@ -2014,6 +2043,7 @@ ghost
 giga-energy
 gigaml
 gigaton
+gigs
 gigsafe
 gimlet
 gismart
@@ -2155,6 +2185,7 @@ halobraid
 halter
 hamilton-ai
 hammerhead-ai
+hammes
 hamsa
 hamster
 hamstergarage
@@ -2199,6 +2230,7 @@ healf
 healnow
 health-universe
 healthaxis
+healthgorilla
 healthleap
 healthmatch
 healthprogresshub
@@ -2296,6 +2328,7 @@ hopae
 hoplynk
 hopper
 hopper-inference
+horizenlabs
 horizon
 horizon3ai
 hospitalio
@@ -2495,9 +2528,11 @@ itva
 iverify
 ivo-ai-inc
 ivo-inc
+ixianrobotics
 iyo
 izea
 jaaq
+jack-jill
 jack-jill-external-ats
 jackarcher
 jameda
@@ -2606,6 +2641,7 @@ kepler
 kepler-ai
 keragon
 kernel
+kertos
 keru-ai
 kestra
 kevins-natural-foods
@@ -2615,6 +2651,7 @@ keystone
 khan-tech
 khoslaventures
 kick
+kicksaw
 kiddom
 kiefer
 kijimea
@@ -2731,6 +2768,7 @@ latitud
 latitude
 latitude-global
 latitudecareers
+latticepartners
 launchdarkly
 launchwellgroup
 laurel
@@ -2809,6 +2847,7 @@ lightspark
 lightspeed
 lightspeedhq
 lighttable
+lightyear-ai
 lilt
 lilt-corporate
 lilt-production
@@ -2878,6 +2917,7 @@ loveholidays
 lovelace
 lowercarboncapital
 lpadesignstudios
+lslaw
 ltv
 lua
 lucid-bots
@@ -2905,6 +2945,7 @@ lunar
 lunar-solar-group
 lunon
 luopay
+lupapets
 luxor
 lyceum
 lydian
@@ -3026,6 +3067,7 @@ meanwhile
 mebe
 mechanism-ventures
 mechanize
+med
 medal
 medallion
 medbill-ai
@@ -3118,6 +3160,7 @@ milesai
 mimica
 mind-company
 mindbeam
+mindbody
 mindly
 mindpeak
 mindrobotics
@@ -3236,6 +3279,7 @@ mycroft
 myedspacecareers
 mymoneymatters
 myparadigm
+myperch
 myriad-ai
 mystenlabs
 mytomorrows
@@ -3288,6 +3332,7 @@ neocognition
 neofinancial
 neon
 neon-health
+neonblue
 neonichiban
 neonredwood
 neotaste

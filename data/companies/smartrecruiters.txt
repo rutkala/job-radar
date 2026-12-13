@@ -64,6 +64,7 @@ accenturefederalservices
 accesa
 accesshr
 accesso1
+accesspay
 accesspro
 accionlabs
 accor
@@ -415,6 +416,7 @@ averydennison
 aviko
 aviladental
 avivgroup
+avrecruit
 awal1
 awpsafety
 awstruepower
@@ -559,6 +561,7 @@ blockitnowinc
 blockville
 blokchaintalentllc
 blouinartinfo1
+blubracket
 blueally
 blueberrylabsprivatelimited
 blueiristechconsulting
@@ -725,6 +728,7 @@ catholicsforchoice
 cavista
 cavistaholdings
 cawst
+cbre-hv
 cbtpsychologyforpersonaldevelopment
 cca1
 ccgbusinesssolutionsllc
@@ -807,6 +811,7 @@ clearleafconsultingptyltd
 clickdimensions
 cliffordchance
 climatiq
+clinch
 cliniquesaint-jean
 clipboardhealth
 cloud4wi
@@ -888,6 +893,7 @@ csgroup
 cstconnections
 ctm360
 cubesquareconceptsprojectslimited
+cuehealthinc
 culinagroup1
 cumsa
 curate
@@ -1381,11 +1387,13 @@ hiflylabs
 hightimes
 hillstonerestaurantgroup
 hireeffect1
+hiretechgroup
 hirevue
 hisllc
 hitachisolutions
 hitchinermanufacturingcoinc
 hive1
+hivemapper
 hiyahealth1
 hmgroup
 homeinsteadcare
@@ -1607,6 +1615,7 @@ keywordsstudios
 kgstechnologygroupinc
 kiabi
 kingandmoffatt
+kinsta
 kipp
 kittitasvalleyhealthcare
 kiuloper
@@ -1679,6 +1688,7 @@ liftedanupworkcompany
 lightwonder
 lilhorselab
 lincoln2
+lineadirecta
 linenchest
 lingraphica
 linkbynet
@@ -1850,6 +1860,7 @@ most2414
 motelone
 mountfitchetgroup
 mpc
+mployeradvisor
 mpsmedicalinc1
 mrbricolage
 mrvaluationconsultingllc
@@ -1912,6 +1923,7 @@ nexity
 next2
 nextdatum
 nextdc
+nextgen
 nexthink
 nexton
 nextsense
@@ -1976,6 +1988,7 @@ optimalresourcing
 optimizely
 optimumcarecorporationllc
 optiv
+orbio
 order
 oricpharmaceuticals
 orkla
@@ -2045,6 +2058,7 @@ pimpmycarroa
 pirsonal
 pitchblackcreative
 pivotageconsulting
+pixibo
 placeboeffect
 plantsandgoodwininc
 play-perfect
@@ -2111,6 +2125,7 @@ publicstorage
 pubmatic
 pullskil1
 pureintegration
+purposefinancial
 q4us
 qadinc
 qantasgroup
@@ -2169,6 +2184,7 @@ redeconsultingservices
 redgategroup
 redicasystems
 redington
+redirontechnologiesinc
 redpointlabs
 redpoints1
 redwingshoecompany
@@ -2707,6 +2723,7 @@ verhoeven
 vericast
 veridapt
 verisk
+veritiv
 versant3
 version1
 verto1

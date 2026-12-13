@@ -1817,6 +1817,7 @@ extendicare/wd10/extendicare2023
 extraspace/wd5/ESS_External
 extraspace/wd5/ess_external
 fabletics/wd1/fabletics
+fabletics/wd1/savagex
 factset/wd1/FactSetCareers
 fahorro/wd3/oportunidades_fdahorro
 faithtechnologies/wd1/FTI
@@ -2473,6 +2474,7 @@ hrone/wd1/pam_transport
 hrone/wd1/trg
 hrone/wd1/universal_logistics_holdings
 hrsystem/wd1/Careers
+hsft/wd1/HSFT
 hshs/wd1/hshscareers
 hss/wd1/HSS_Careers
 hss/wd1/assets
@@ -3031,6 +3033,7 @@ maricopa/wd1/JB_External
 maricopa/wd1/MCAO_External
 maricopa/wd1/MCSO_External
 maricopa/wd1/MC_External
+maricopa/wd1/administrativeuseonlyexternalsite
 maricopa/wd1/assets
 maricopa/wd1/jb_external
 maricopa/wd1/mc_external
