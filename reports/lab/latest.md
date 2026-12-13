@@ -1,6 +1,6 @@
-# Laboratory jobs: job radar, 2026-12-12
+# Laboratory jobs: job radar, 2026-12-13
 
-**Matches: 0 new, 0 still open. Part-time / temporary: 0 new, 0 still open. Jobs read today: 578929.**
+**Matches: 0 new, 0 still open. Part-time / temporary: 0 new, 0 still open. Jobs read today: 576146.**
 
 ## New today
 
