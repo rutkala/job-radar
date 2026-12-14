@@ -1,18 +1,20 @@
 # Job radar, 2026-12-14
 
-**Roles: 1 new, 100 still open. Parallel work: 1 new, 58 still open.**
+**Roles: 2 new, 100 still open. Parallel work: 2 new, 59 still open.**
 
 ## Roles: new today
 
 | Score | Role | Company | Where | Posted | Notes |
 |---|---|---|---|---|---|
-| 65 | [Pricing Product Owner (f/m/n)](https://jobs.smartrecruiters.com/inpost/744000166443069) | inpost | Poland, office or hybrid: Warszawa, Województwo mazowieckie, pl | 2026-12-10 | office days |
+| 56 | [Product Manager – Contact Centre Supervisor Experience and Insights](https://job-boards.greenhouse.io/vonage/jobs/8963576002) | vonage | Poland, office or hybrid: Poland / Wroclaw, Poland (Hybrid) | 2026-12-14 | office days |
+| 45 | [Databricks Solution Architect / Technical Lead](https://job-boards.greenhouse.io/horizonindustrieslimited/jobs/5510480008) | horizonindustrieslimited | Remote, region not stated: REMOTE / Remote | 2026-12-14 |  |
 
 ## Parallel work (alongside the current contract): new today
 
 | Score | Role | Company | Where | Posted | Notes |
 |---|---|---|---|---|---|
-| 77 | [Build a School Data Platform with Automated Imports, Dashboards and Reports](https://www.freelancer.com/projects/informatica-powercenter-etl/Build-School-Data-Platform-with) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
+| 87 | [Sales Analytics Dashboard and Insights](https://www.freelancer.com/projects/data-analysis/Sales-Analytics-Dashboard-Insights) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
+| 58 | [Product Manager – Contact Centre Supervisor Experience and Insights](https://job-boards.greenhouse.io/vonage/jobs/8963576002) | vonage | Poland, office or hybrid: Poland / Wroclaw, Poland (Hybrid) | 2026-12-14 | short-term (up to 12 months): "temporary" |
 
 ## Roles: still open
 
@@ -76,7 +78,7 @@
 | 66 | [AI-Native Business Consultant](https://ttms.traffit.com/public/an/18ba8c457e6b83de281d8e58faf0fef9447339594e413d3d?source=career_page) | ttms | Location unclear, remote mentioned:  | 2026-09-15 |  |
 | 66 | [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Dropbox | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 66 | [Business Intelligence Data Architect](https://www.contentstack.com/company/careers/8045018003?gh_jid=8045018003) | contentstack | Remote, Europe or worldwide: Remote - Netherlands or Portgual / Europe | 2026-11-12 |  |
-| 65 | [Media & Insights Manager F/M](https://betclic-group.breezy.hr/p/271f1efc2ad401-media-insights-manager-f-m) | betclic-group | Poland, remote: Poland (remote) | 2026-12-11 |  |
+| 65 | [Media & Insights Manager F/M](https://betclic-group.breezy.hr/p/271f1efc2ad401-media-insights-manager-f-m) | betclic-group | Poland, remote: Poland (remote) | 2026-12-14 |  |
 | 65 | [Solutions Architect – Data Analytics](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/Solutions-Architect---Data-Analytics--Remote-_R-140333) | ferguson | Remote, region not stated: Remote | 2026-11-09 |  |
 | 65 | [Growth Product Manager / Uplift](https://job-boards.eu.greenhouse.io/boosta/jobs/5040214101) | boosta | Remote, Europe or worldwide: Remote, Europe; Remote, Ukraine / Remote Global | 2026-11-20 |  |
 | 65 | [Product Manager - Market Data](https://job-boards.greenhouse.io/alpaca/jobs/6207943004) | alpaca | Remote, Europe or worldwide: Remote - Americas / Remote - Global - Anywhere | 2026-09-29 |  |
@@ -86,6 +88,7 @@
 | 65 | [Reporting & ERP Lead](https://jobs.ashbyhq.com/universe/2abe7c63-94fd-47b5-a291-ea9c609daccc) | universe | Poland, remote: Kyiv or Warsaw, Lviv, Remote | 2026-11-20 |  |
 | 65 | [Sr. Manager, Analytics & Strategy](https://jobs.ashbyhq.com/zapier/7dd68291-3696-4fd0-a5d0-24ab73d22fff) | zapier | Remote, Europe or worldwide: NAMER, India, European Union, EMEA | 2026-11-30 |  |
 | 65 | [Data Product Lead - Fintech Engineering (m/f/n)](https://jobs.smartrecruiters.com/inpost/744000162499079) | inpost | Poland, office or hybrid: Warszawa / Kraków, pl | 2026-11-19 | office days |
+| 65 | [Pricing Product Owner (f/m/n)](https://jobs.smartrecruiters.com/inpost/744000166443069) | inpost | Poland, office or hybrid: Warszawa, Województwo mazowieckie, pl | 2026-12-10 | office days |
 | 65 | [Staff Product Manager](https://www.cognism.com/careers?gh_jid=5057018101#open_roles) | cognism | Poland, office or hybrid: Warsaw | 2026-12-03 | office days |
 | 64 | [Business Analyst](https://ensono.com/company/careers/jobs-board/?gh_jid=4762108005) | ensono | Poland, remote: Remote - United Kingdom; Remote – Poland / Remote - United K | 2026-12-09 |  |
 | 64 | [Business Product Owner - Poland](https://globalwindservice.recruitee.com/o/business-product-owner-poland) | globalwindservice | Poland, office or hybrid: Szczecin, Zachodniopomorskie, Poland | 2026-12-10 | office days |
@@ -117,7 +120,6 @@
 | 62 | [Insights Manager II, Retail Insights](https://weworkremotely.com/remote-jobs/instacart-insights-manager-ii-retail-insights) | Instacart | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 61 | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002) | databricks | Text says remote from Poland or Europe: Remote - United Kingdom / London, United Kingdom | 2026-12-04 |  |
 | 61 | [Business Analyst / Project Manager](https://job-boards.eu.greenhouse.io/xntltd/jobs/5021449101) | xntltd | Poland, remote: Armenia / Georgia - Remote, Kazakhstan - Remote, Poland - Re | 2026-12-10 |  |
-| 61 | [Radar Product Manager](https://job-boards.greenhouse.io/leolabsinc/jobs/4444479009) | leolabsinc | Remote, region not stated: Remote | 2026-11-11 |  |
 
 ## Parallel work: still open
 
@@ -138,6 +140,7 @@
 | 79 | [Real-Time Call Analytics & Reporting Dashboard—Avaya SMDR Analytics](https://www.freelancer.com/projects/api/Real-Time-Call-Analytics-Reporting) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 78 | [Senior Data Analyst](https://jobs.ashbyhq.com/gridwise/09714da5-0df7-4f76-a0f6-30818a7bab69) | gridwise | Poland, remote: Latin America, Poland | 2026-11-17 | other timezone (late-afternoon work): "overlap with the us team. us" |
 | 77 | [Interactive Excel Expense Dashboard](https://www.freelancer.com/projects/data-visualization/Interactive-Excel-Expense-Dashboard) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
+| 77 | [Build a School Data Platform with Automated Imports, Dashboards and Reports](https://www.freelancer.com/projects/informatica-powercenter-etl/Build-School-Data-Platform-with) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 76 | [Senior Data Analyst](https://job-boards.greenhouse.io/nearform/jobs/7732200003) | nearform | Poland, remote mentioned in the text: Poland | 2026-11-19 | short-term (up to 12 months): "3 month initial contract" |
 | 74 | [Consultant, Business Intelligence](https://job-boards.greenhouse.io/apiphani/jobs/5236591007) | apiphani | Remote, region not stated: Remote | 2026-11-09 | part-time: "part-time" |
 | 74 | [Senior Power BI Analytics Engineer – Remote (US)](https://job-boards.greenhouse.io/aspenviewtech/jobs/4414791009) | aspenviewtech | Remote, other timezone, open to people abroad: United States / HQ | 2026-11-07 | other timezone (late-afternoon work): "u.s. business hours" |
@@ -187,26 +190,26 @@
 | Source | Companies known | Checked today | Jobs read | Matches | Gone | Errors | Note |
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
-| arbeitnow | 0 | 1 | 1500 | 1 | 0 | 0 |  |
-| ashby | 4833 | 3800 | 61483 | 26 | 6 | 0 |  |
-| bamboohr | 12656 | 9846 | 51673 | 26 | 0 | 7 |  |
-| breezy | 3848 | 2762 | 27116 | 1 | 1 | 0 |  |
-| freelancer | 0 | 1 | 50 | 1 | 0 | 0 |  |
-| greenhouse | 11931 | 7721 | 215636 | 97 | 6 | 0 | slowed down 15 times |
-| hackernews | 0 | 1 | 703 | 0 | 0 | 0 |  |
+| arbeitnow | 0 | 1 | 1500 | 0 | 0 | 0 |  |
+| ashby | 4833 | 3798 | 61182 | 26 | 8 | 0 |  |
+| bamboohr | 12656 | 9843 | 51503 | 26 | 0 | 10 |  |
+| breezy | 3848 | 2762 | 26597 | 1 | 1 | 0 |  |
+| freelancer | 0 | 1 | 44 | 2 | 0 | 0 |  |
+| greenhouse | 11931 | 7702 | 213477 | 97 | 2 | 0 | slowed down 32 times |
+| hackernews | 0 | 1 | 705 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 2 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2537 | 1878 | 63361 | 14 | 1 | 0 |  |
-| lever_eu | 126 | 84 | 3259 | 2 | 0 | 0 |  |
-| personio | 7471 | 3928 | 30863 | 2 | 2 | 0 | slowed down 31 times |
-| pinpoint | 964 | 884 | 17415 | 1 | 4 | 0 |  |
-| recruitee | 4173 | 988 | 18364 | 0 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2537 | 1878 | 63176 | 14 | 1 | 0 |  |
+| lever_eu | 126 | 84 | 3250 | 2 | 0 | 0 |  |
+| personio | 7471 | 4479 | 35680 | 3 | 1 | 0 | slowed down 39 times |
+| pinpoint | 964 | 882 | 17446 | 1 | 6 | 0 |  |
+| recruitee | 4173 | 727 | 12666 | 5 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 12 | 0 | 0 | 0 |  |
-| smartrecruiters | 2881 | 2879 | 59254 | 14 | 0 | 0 |  |
-| teamtailor | 3804 | 1285 | 14925 | 0 | 9 | 0 |  |
-| traffit | 554 | 442 | 6313 | 23 | 0 | 0 |  |
-| weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 |  |
-| workable | 7498 | 406 | 4121 | 1 | 26 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| smartrecruiters | 2881 | 2879 | 59197 | 12 | 0 | 0 |  |
+| teamtailor | 3804 | 1290 | 14835 | 0 | 4 | 0 |  |
+| traffit | 554 | 442 | 6334 | 23 | 0 | 0 |  |
+| weworkremotely | 0 | 1 | 100 | 2 | 0 | 0 |  |
+| workable | 7498 | 346 | 4540 | 0 | 20 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | workday | 5271 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
