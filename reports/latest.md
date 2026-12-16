@@ -6,7 +6,7 @@
 
 | Score | Role | Company | Where | Posted | Notes |
 |---|---|---|---|---|---|
-| 67 | [Manager, People Analytics](https://job-boards.greenhouse.io/canonical/jobs/7836561) | canonical | Text says remote from Poland or Europe: Home based - EMEA / Home Based - Americas, Home Based - EMEA | 2026-12-15 |  |
+| 67 | [Product Manager, Data Platform](https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4765013005) | paveakatroveinformationtechnologies | Poland, remote mentioned in the text: Krakow, Poland / Kraków | 2026-12-16 |  |
 
 ## Parallel work (alongside the current contract): new today
 
@@ -61,6 +61,7 @@ Nothing new today.
 | 68 | [Data & Solution Architect](https://primaris.traffit.com/public/an/33b1ea5d8d480165beb570a3be87a7b955444d5a?source=career_page) | primaris | Location unclear, remote mentioned:  | 2026-11-17 |  |
 | 68 | [Senior Product Manager, Atlas Agent Engine](https://www.mongodb.com/careers/job/?gh_jid=8406987) | mongodb | Text says remote from Poland or Europe: Ontario; Quebec; Toronto / Toronto | 2026-12-08 |  |
 | 67 | [IT Project Manager – Data, BI & Analytics](https://bpxsa.traffit.com/public/an/26713862976e111abfd2431c1337fc984e714a6e?source=career_page) | bpxsa | Poland, office or hybrid: Katowice, Polska | 2026-12-03 | office days |
+| 67 | [Manager, People Analytics](https://job-boards.greenhouse.io/canonical/jobs/7836561) | canonical | Text says remote from Poland or Europe: Home based - EMEA / Home Based - Americas, Home Based - EMEA | 2026-12-15 |  |
 | 67 | [Manager, People Analytics](https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8373747) | canonical_managed_posts | Poland, remote mentioned in the text: Warsaw, Poland / Home Based - Americas, Home Based - EMEA | 2026-11-10 |  |
 | 67 | [Sales Engineer](https://jobs.ashbyhq.com/iceye/1102b455-bc29-4db3-947e-81056a37b99c) | iceye | Poland, remote: Espoo, Amsterdam, Lisbon, Valencia, Berlin, Athens, Munich,  | 2026-10-27 |  |
 | 67 | [Principal, Product Analytics](https://jobs.ashbyhq.com/synthesia/719230ba-1079-4b7a-af5d-b94c282981d2) | synthesia | Remote, Europe or worldwide: Europe | 2026-10-27 |  |
@@ -115,7 +116,6 @@ Nothing new today.
 | 60 | [AI Enablement and Learning Specialist](https://jobs.lever.co/superside/1c1c63a1-164b-42ef-9fc1-2ae12257d730) | superside | Remote, Europe or worldwide: EMEA (remote) | 2026-10-13 |  |
 | 60 | [Solutions Architect - Healthcare/Life Sciences Team (HLS)](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-healthcare-life-sciences-team-hls) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 60 | [Solutions Architect - Retail, Travel & Hospitality](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail-travel-hospitality) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
-| 60 | [Principal Product Manager – Database Change Governance, Security & Ecosystem Integrations (Remote, US-Based)](https://www.liquibase.com/company/careers?gh_jid=8011001) | liquibase | Remote, region not stated: Remote | 2026-10-19 |  |
 
 ## Parallel work: still open
 
@@ -182,25 +182,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 0 | 0 | 0 |  |
-| ashby | 4833 | 3794 | 61000 | 28 | 4 | 0 |  |
-| bamboohr | 12656 | 9838 | 51299 | 28 | 0 | 5 |  |
-| breezy | 3848 | 2760 | 26519 | 2 | 2 | 0 |  |
-| freelancer | 0 | 1 | 40 | 2 | 0 | 0 |  |
-| greenhouse | 11931 | 7691 | 213919 | 97 | 11 | 0 | slowed down 34 times |
-| hackernews | 0 | 1 | 710 | 0 | 0 | 0 |  |
+| ashby | 4833 | 3788 | 60716 | 26 | 7 | 0 |  |
+| bamboohr | 12656 | 9550 | 49735 | 28 | 0 | 5 | time budget reached; the rest is checked on the next runs |
+| breezy | 3848 | 2759 | 26543 | 2 | 3 | 0 |  |
+| freelancer | 0 | 1 | 42 | 2 | 0 | 0 |  |
+| greenhouse | 11931 | 7694 | 213295 | 93 | 6 | 0 | slowed down 31 times |
+| hackernews | 0 | 1 | 712 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 1 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2537 | 1877 | 63444 | 14 | 1 | 0 |  |
-| lever_eu | 126 | 84 | 3248 | 2 | 0 | 0 |  |
-| personio | 7471 | 4226 | 33543 | 3 | 8 | 0 | slowed down 35 times |
-| pinpoint | 964 | 882 | 17282 | 1 | 0 | 0 |  |
-| recruitee | 4173 | 991 | 18688 | 1 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2537 | 1877 | 63622 | 14 | 1 | 0 |  |
+| lever_eu | 126 | 84 | 3250 | 2 | 0 | 0 |  |
+| personio | 7471 | 3965 | 31067 | 2 | 1 | 0 | slowed down 36 times |
+| pinpoint | 964 | 882 | 17323 | 1 | 0 | 0 |  |
+| recruitee | 4173 | 887 | 15113 | 2 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| remotive | 0 | 1 | 11 | 0 | 0 | 0 |  |
-| smartrecruiters | 2881 | 2879 | 59052 | 12 | 0 | 0 |  |
-| teamtailor | 3804 | 1290 | 14701 | 0 | 0 | 0 |  |
-| traffit | 554 | 442 | 6365 | 22 | 0 | 0 |  |
+| remotive | 0 | 1 | 12 | 0 | 0 | 0 |  |
+| smartrecruiters | 2881 | 2879 | 58956 | 11 | 0 | 0 |  |
+| teamtailor | 3804 | 1278 | 14659 | 0 | 12 | 0 |  |
+| traffit | 554 | 442 | 6357 | 21 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 2 | 0 | 0 |  |
-| workable | 7498 | 399 | 12675 | 0 | 20 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 393 | 7214 | 1 | 20 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | workday | 5271 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
