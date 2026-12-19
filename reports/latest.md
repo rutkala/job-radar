@@ -1,16 +1,21 @@
-# Job radar, 2026-12-18
+# Job radar, 2026-12-19
 
-**Roles: 1 new, 100 still open. Parallel work: 0 new, 54 still open.**
+**Roles: 4 new, 100 still open. Parallel work: 1 new, 54 still open.**
 
 ## Roles: new today
 
 | Score | Role | Company | Where | Posted | Notes |
 |---|---|---|---|---|---|
-| 49 | [Senior Business Analyst](https://ttms.traffit.com/public/an/d76e895a893bd2c2b595606833043efb7a4d485763773d3d?source=career_page) | ttms | Location unclear, remote mentioned:  | 2026-11-09 |  |
+| 73 | [Senior Technical Product Manager](https://job-boards.greenhouse.io/motivity/jobs/4559256009) | motivity | Remote, region not stated: Remote - Work from Home / Remote - work from home | 2026-12-18 |  |
+| 49 | [Head of Analytics Engineering](https://jobs.ashbyhq.com/ClassDojo/a56caa1c-dc5d-4636-b4c6-2a02878c67e2) | classdojo | Remote, region not stated: Remote | 2026-12-17 |  |
+| 47 | [Grants and Reporting Manager](https://meritamerica.org/join-our-team/open-roles/?gh_jid=6300150004) | meritamerica | Remote, region not stated: Remote | 2026-12-18 |  |
+| 45 | [Senior Associate AI Enablement](https://biblica.bamboohr.com/careers/68) | biblica | Remote, region not stated: (remote) |  |  |
 
 ## Parallel work (alongside the current contract): new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 57 | [Grants and Reporting Manager](https://meritamerica.org/join-our-team/open-roles/?gh_jid=6300150004) | meritamerica | Remote, region not stated: Remote | 2026-12-18 | part-time: "part-time" |
 
 ## Roles: still open
 
@@ -69,11 +74,10 @@ Nothing new today.
 | 67 | [Principal, Product Analytics](https://jobs.ashbyhq.com/synthesia/719230ba-1079-4b7a-af5d-b94c282981d2) | synthesia | Remote, Europe or worldwide: Europe | 2026-10-27 |  |
 | 67 | [Product Analytics Manager](https://jobs.eu.lever.co/olx/8bd4d642-9613-493d-85e5-4c61039a9748) | olx | Poland, remote: Remote Poland, Poland (remote) | 2026-11-11 |  |
 | 67 | [Project Manager (Analytics&AI)](https://ttms.traffit.com/public/an/0c099f310af67e21c864a58878edf5184358585337673d3d?source=career_page) | ttms | Location unclear, remote mentioned:  | 2026-10-01 |  |
-| 67 | [Sr. Manager, Enterprise Analytics - G&A](https://weworkremotely.com/remote-jobs/6sense-sr-manager-enterprise-analytics-g-a) | 6sense | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 66 | [Senior Product Manager – Retail Media Data, Measurement & Auction Strategy (m/f/d)](https://jobs.smartrecruiters.com/redcare-pharmacy/744000158091479) | redcare-pharmacy | Text says remote from Poland or Europe: Köln, NRW, de | 2026-10-27 |  |
 | 66 | [AI-Native Business Consultant](https://ttms.traffit.com/public/an/18ba8c457e6b83de281d8e58faf0fef9447339594e413d3d?source=career_page) | ttms | Location unclear, remote mentioned:  | 2026-09-15 |  |
 | 66 | [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Dropbox | Remote, Europe or worldwide: Anywhere in the World |  |  |
-| 66 | [Business Intelligence Data Architect](https://www.contentstack.com/company/careers/8045018003?gh_jid=8045018003) | contentstack | Remote, Europe or worldwide: Remote - Netherlands or Portgual / Europe | 2026-11-12 |  |
+| 66 | [Business Intelligence Data Architect](https://www.contentstack.com/company/careers/8045018003?gh_jid=8045018003) | contentstack | Remote, Europe or worldwide: Remote - Netherlands or Portgual / Europe | 2026-12-18 |  |
 | 65 | [Media & Insights Manager F/M](https://betclic-group.breezy.hr/p/1bebe8ae937f01-media-insights-manager-f-m) | betclic-group | Poland, remote: Warsaw, PL (remote) | 2026-12-15 |  |
 | 65 | [Growth Product Manager / Uplift](https://job-boards.eu.greenhouse.io/boosta/jobs/5040214101) | boosta | Remote, Europe or worldwide: Remote, Europe; Remote, Ukraine / Remote Global | 2026-12-17 |  |
 | 65 | [Product Manager - Market Data](https://job-boards.greenhouse.io/alpaca/jobs/6207943004) | alpaca | Remote, Europe or worldwide: Remote - Americas / Remote - Global - Anywhere | 2026-09-29 |  |
@@ -86,12 +90,11 @@ Nothing new today.
 | 65 | [Staff Product Manager](https://www.cognism.com/careers?gh_jid=5057018101#open_roles) | cognism | Poland, office or hybrid: Warsaw | 2026-12-03 | office days |
 | 64 | [Business Analyst](https://ensono.com/company/careers/jobs-board/?gh_jid=4762108005) | ensono | Poland, remote: Remote - United Kingdom; Remote – Poland / Remote - United K | 2026-12-16 |  |
 | 64 | [Business Product Owner - Poland](https://globalwindservice.recruitee.com/o/business-product-owner-poland) | globalwindservice | Poland, office or hybrid: Szczecin, Zachodniopomorskie, Poland | 2026-12-10 | office days |
-| 64 | [Solutions Architect Deployment Strategist](https://job-boards.greenhouse.io/planetlabs/jobs/7377994) | planetlabs | Remote, Europe or worldwide: Abu Dhabi, UAE / EMEA, Remote | 2026-11-25 |  |
+| 64 | [Solutions Architect Deployment Strategist](https://job-boards.greenhouse.io/planetlabs/jobs/7377994) | planetlabs | Remote, Europe or worldwide: Abu Dhabi, UAE / EMEA, Remote | 2026-12-18 |  |
 | 64 | [Senior Product Manager, Data Insights & Analytics](https://job-boards.greenhouse.io/verve/jobs/8902370002) | verve | Text says remote from Poland or Europe: Dublin, Ireland; London, UK / EMEA | 2026-11-06 |  |
 | 64 | [Product Manager](https://jobs.ashbyhq.com/fresnosummit/0d4c1b87-cc00-40ab-b21a-b9d95dbb8157) | fresnosummit | Remote, region not stated: Remote | 2026-12-07 |  |
 | 64 | [AI / ML Consultant](https://jobs.lever.co/crosslaketech/12c592e5-7682-452c-bd3a-3bc73e8353ac) | crosslaketech | Remote, Europe or worldwide: Remote (Europe) (remote) | 2026-09-24 |  |
 | 64 | [Senior Technical Product Manager – Tracking Data (m/f/d)](https://jobs.smartrecruiters.com/redcare-pharmacy/744000167618549) | redcare-pharmacy | Text says remote from Poland or Europe: Köln, NRW, de | 2026-12-17 |  |
-| 64 | [Solutions Architect - Retail](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 64 | [Consulting Pre-Sales Systems Engineer, Strategics - Comcast](https://weworkremotely.com/remote-jobs/everpure-consulting-pre-sales-systems-engineer-strategics-comcast?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 64 | [Director, Systems (Presales) Engineering Strategics - FSI - UK](https://weworkremotely.com/remote-jobs/everpure-director-systems-presales-engineering-strategics-fsi-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 64 | [Pre-Sales Systems Engineer, Commercial - AL/TN/GA](https://weworkremotely.com/remote-jobs/everpure-pre-sales-systems-engineer-commercial-al-tn-ga?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
@@ -114,8 +117,10 @@ Nothing new today.
 | 60 | [Lead Business Intelligence Engineer](https://jobs.ashbyhq.com/aduro-advisors/cbf7365d-d73d-4782-97b8-7d854a84535d) | aduro-advisors | Remote, region not stated: Remote | 2026-12-17 |  |
 | 60 | [Strategic Insights, Director / Sr. Director](https://jobs.ashbyhq.com/newtonx/157a759e-8b45-42d6-8218-71581fdc8ef2) | newtonx | Remote, region not stated: Remote | 2026-12-10 |  |
 | 60 | [AI Enablement and Learning Specialist](https://jobs.lever.co/superside/1c1c63a1-164b-42ef-9fc1-2ae12257d730) | superside | Remote, Europe or worldwide: EMEA (remote) | 2026-10-13 |  |
-| 60 | [Solutions Architect - Retail, Travel & Hospitality](https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail-travel-hospitality) | Databricks | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 60 | [Principal Product Manager – Database Change Governance, Security & Ecosystem Integrations (Remote, US-Based)](https://www.liquibase.com/company/careers?gh_jid=8011001) | liquibase | Remote, region not stated: Remote | 2026-10-19 |  |
+| 59 | [AI Enablement Expert](https://11bitstudios.recruitee.com/o/ai-enablement-expert) | 11bitstudios | Poland, remote mentioned in the text: Warszawa, Mazowieckie, Poland | 2026-11-09 |  |
+| 59 | [Software and Solution Architect](https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4880244101) | eqtpartners | Poland, office or hybrid: Warszawa, Masovian Voivodeship, Poland / Warsaw | 2026-12-19 | office days |
+| 59 | [Senior Solutions Engineer - Presales](https://job-boards.eu.greenhouse.io/lighthouse/jobs/5020412101) | lighthouse | Text says remote from Poland or Europe: Barcelona, Spain / Barcelona Office | 2026-12-17 |  |
 
 ## Parallel work: still open
 
@@ -157,7 +162,7 @@ Nothing new today.
 | 62 | [Analytics Engineer Contractor](https://jobs.lever.co/blueland/d7f4e61f-9fce-4e02-bd53-2f289a3e9449) | blueland | Remote, region not stated: Remote (remote) | 2026-10-08 | freelance / contract: "contractor" |
 | 60 | [Senior Microsoft Fabric Data Engineer](https://abstra.bamboohr.com/careers/153) | abstra | Remote, region not stated: (remote) |  | freelance / contract: "contractor" |
 | 60 | [Data Governance & Access Control Consultant (Microsoft Fabric)](https://billigence.bamboohr.com/careers/687) | billigence | Remote, region not stated: (remote) |  | freelance / contract: "contractor" |
-| 60 | [Data Analyst](https://www.talkspace.com/careers/job?gh_jid=6214066004) | talkspace | Remote, other timezone, open to people abroad: New York, NY (Remote) / Talkspace | 2026-12-16 | other timezone (late-afternoon work): "eastern hours" |
+| 60 | [Data Analyst](https://www.talkspace.com/careers/job?gh_jid=6214066004) | talkspace | Remote, other timezone, open to people abroad: New York, NY (Remote) / Talkspace | 2026-12-18 | other timezone (late-afternoon work): "eastern hours" |
 | 59 | [Sr. Project Controls Analyst](https://senecaholdings.com/jobs/?gh_jid=4755002005) | shinvestmentsllc | Remote, region not stated: Remote | 2026-11-20 | part-time: "30 hours a week" |
 | 58 | [Product Manager – Contact Centre Supervisor Experience and Insights](https://job-boards.greenhouse.io/vonage/jobs/8963576002) | vonage | Poland, office or hybrid: Poland / Wroclaw, Poland (Hybrid) | 2026-12-14 | short-term (up to 12 months): "temporary" |
 | 57 | [Analytics Developer (8-Month Term)](https://npffpn.bamboohr.com/careers/125) | npffpn | Remote, region not stated: (remote) |  | freelance / contract: "contract"; short-term (up to 12 months): "8-month term) / term contract" |
@@ -182,25 +187,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 0 | 0 | 0 |  |
-| ashby | 4833 | 3780 | 60396 | 25 | 8 | 0 |  |
-| bamboohr | 12656 | 9829 | 51107 | 29 | 0 | 7 |  |
-| breezy | 3848 | 2742 | 26229 | 2 | 13 | 0 |  |
-| freelancer | 0 | 1 | 46 | 3 | 0 | 0 |  |
-| greenhouse | 11931 | 7682 | 207919 | 93 | 6 | 0 | slowed down 36 times |
-| hackernews | 0 | 1 | 713 | 0 | 0 | 0 |  |
+| ashby | 4833 | 3772 | 60279 | 26 | 16 | 0 |  |
+| bamboohr | 12656 | 9827 | 51102 | 30 | 0 | 7 |  |
+| breezy | 3848 | 2742 | 26640 | 2 | 12 | 0 |  |
+| freelancer | 0 | 1 | 47 | 3 | 0 | 0 |  |
+| greenhouse | 11931 | 7682 | 213109 | 95 | 10 | 0 | slowed down 30 times |
+| hackernews | 0 | 1 | 708 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 1 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2537 | 1877 | 63480 | 12 | 0 | 0 |  |
-| lever_eu | 126 | 84 | 3200 | 2 | 0 | 0 |  |
-| personio | 7471 | 4074 | 32458 | 0 | 4 | 0 | slowed down 32 times |
-| pinpoint | 964 | 880 | 17369 | 1 | 2 | 0 |  |
-| recruitee | 4173 | 1041 | 21181 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| remoteok | 0 | 1 | 100 | 0 | 0 | 0 |  |
+| lever | 2537 | 1877 | 63177 | 12 | 0 | 0 |  |
+| lever_eu | 126 | 84 | 3217 | 2 | 0 | 0 |  |
+| personio | 7471 | 4470 | 35411 | 1 | 1 | 0 | slowed down 35 times |
+| pinpoint | 964 | 880 | 17325 | 1 | 0 | 0 |  |
+| recruitee | 4173 | 1086 | 19265 | 5 | 3 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| remoteok | 0 | 1 | 99 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 13 | 0 | 0 | 0 |  |
-| smartrecruiters | 2881 | 2879 | 58969 | 11 | 0 | 0 |  |
-| teamtailor | 3804 | 1290 | 14679 | 0 | 0 | 0 |  |
-| traffit | 554 | 442 | 6340 | 21 | 0 | 0 |  |
-| weworkremotely | 0 | 1 | 100 | 2 | 0 | 0 |  |
-| workable | 7498 | 601 | 6142 | 0 | 7 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| smartrecruiters | 2881 | 2879 | 58957 | 11 | 0 | 0 |  |
+| teamtailor | 3804 | 1290 | 14681 | 0 | 0 | 0 |  |
+| traffit | 554 | 442 | 6320 | 21 | 0 | 0 |  |
+| weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 |  |
+| workable | 7498 | 582 | 11540 | 0 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | workday | 5271 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
