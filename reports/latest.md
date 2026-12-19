@@ -1,21 +1,16 @@
 # Job radar, 2026-12-19
 
-**Roles: 4 new, 100 still open. Parallel work: 1 new, 54 still open.**
+**Roles: 1 new, 100 still open. Parallel work: 0 new, 55 still open.**
 
 ## Roles: new today
 
 | Score | Role | Company | Where | Posted | Notes |
 |---|---|---|---|---|---|
-| 73 | [Senior Technical Product Manager](https://job-boards.greenhouse.io/motivity/jobs/4559256009) | motivity | Remote, region not stated: Remote - Work from Home / Remote - work from home | 2026-12-18 |  |
-| 49 | [Head of Analytics Engineering](https://jobs.ashbyhq.com/ClassDojo/a56caa1c-dc5d-4636-b4c6-2a02878c67e2) | classdojo | Remote, region not stated: Remote | 2026-12-17 |  |
-| 47 | [Grants and Reporting Manager](https://meritamerica.org/join-our-team/open-roles/?gh_jid=6300150004) | meritamerica | Remote, region not stated: Remote | 2026-12-18 |  |
-| 45 | [Senior Associate AI Enablement](https://biblica.bamboohr.com/careers/68) | biblica | Remote, region not stated: (remote) |  |  |
+| 79 | [Data Analytics Manager, Finance](https://himalayas.app/companies/stanley-black-decker/jobs/data-analytics-manager-finance?utm_source=api) | Stanley Black & Decker | Poland, remote: Poland |  |  |
 
 ## Parallel work (alongside the current contract): new today
 
-| Score | Role | Company | Where | Posted | Notes |
-|---|---|---|---|---|---|
-| 57 | [Grants and Reporting Manager](https://meritamerica.org/join-our-team/open-roles/?gh_jid=6300150004) | meritamerica | Remote, region not stated: Remote | 2026-12-18 | part-time: "part-time" |
+Nothing new today.
 
 ## Roles: still open
 
@@ -39,6 +34,7 @@
 | 75 | [Sr. Product Manager - AI Builder](https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703) | Intermedia | Remote, Europe or worldwide: Europe | 2026-12-07 |  |
 | 74 | [Lead Data Analyst](https://jobs.ashbyhq.com/ruby-labs/a680a85e-8af2-4d15-a126-fb9d18930f98) | ruby-labs | Poland, remote: Ukraine, Moldova, Latvia, Albania, North Macedonia, Slovakia | 2026-10-06 |  |
 | 74 | [Product Owner (No-Code Analytics)](https://jobs.eu.lever.co/creatio/1a527336-a67d-4c5b-9693-702199b4d8bc) | creatio | Poland, remote: Poland (remote) | 2026-12-01 |  |
+| 73 | [Senior Technical Product Manager](https://job-boards.greenhouse.io/motivity/jobs/4559256009) | motivity | Remote, region not stated: Remote - Work from Home / Remote - work from home | 2026-12-18 |  |
 | 73 | [Senior Product Manager](https://job-boards.greenhouse.io/nozominetworks/jobs/4745042005) | nozominetworks | Text says remote from Poland or Europe: United States / Remote | 2026-12-04 |  |
 | 72 | [Development Manager - Executive reporting](https://apply.workable.com/j/281CFC05CF) | action1 | Poland, remote: Poland | 2026-09-10 |  |
 | 72 | [Solution Architect - Healthcare (Mid/Senior)](https://apply.workable.com/j/56A2695B4D) | exerizon | Poland, remote: Warsaw, Masovian Voivodeship, Poland | 2026-10-20 |  |
@@ -120,7 +116,6 @@
 | 60 | [Principal Product Manager – Database Change Governance, Security & Ecosystem Integrations (Remote, US-Based)](https://www.liquibase.com/company/careers?gh_jid=8011001) | liquibase | Remote, region not stated: Remote | 2026-10-19 |  |
 | 59 | [AI Enablement Expert](https://11bitstudios.recruitee.com/o/ai-enablement-expert) | 11bitstudios | Poland, remote mentioned in the text: Warszawa, Mazowieckie, Poland | 2026-11-09 |  |
 | 59 | [Software and Solution Architect](https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4880244101) | eqtpartners | Poland, office or hybrid: Warszawa, Masovian Voivodeship, Poland / Warsaw | 2026-12-19 | office days |
-| 59 | [Senior Solutions Engineer - Presales](https://job-boards.eu.greenhouse.io/lighthouse/jobs/5020412101) | lighthouse | Text says remote from Poland or Europe: Barcelona, Spain / Barcelona Office | 2026-12-17 |  |
 
 ## Parallel work: still open
 
@@ -165,6 +160,7 @@
 | 60 | [Data Analyst](https://www.talkspace.com/careers/job?gh_jid=6214066004) | talkspace | Remote, other timezone, open to people abroad: New York, NY (Remote) / Talkspace | 2026-12-18 | other timezone (late-afternoon work): "eastern hours" |
 | 59 | [Sr. Project Controls Analyst](https://senecaholdings.com/jobs/?gh_jid=4755002005) | shinvestmentsllc | Remote, region not stated: Remote | 2026-11-20 | part-time: "30 hours a week" |
 | 58 | [Product Manager – Contact Centre Supervisor Experience and Insights](https://job-boards.greenhouse.io/vonage/jobs/8963576002) | vonage | Poland, office or hybrid: Poland / Wroclaw, Poland (Hybrid) | 2026-12-14 | short-term (up to 12 months): "temporary" |
+| 57 | [Grants and Reporting Manager](https://meritamerica.org/join-our-team/open-roles/?gh_jid=6300150004) | meritamerica | Remote, region not stated: Remote | 2026-12-18 | part-time: "part-time" |
 | 57 | [Analytics Developer (8-Month Term)](https://npffpn.bamboohr.com/careers/125) | npffpn | Remote, region not stated: (remote) |  | freelance / contract: "contract"; short-term (up to 12 months): "8-month term) / term contract" |
 | 56 | [HR Data Project - Product Owner / Business analyst](https://jobs.lever.co/margo-group/1c6deb27-c035-4540-bcf3-09a796443536) | margo-group | Poland, office or hybrid: Warsaw (hybrid) | 2026-09-28 | freelance / contract: "contract" |
 | 55 | [Director, Financial & External Reporting](https://jobs.ashbyhq.com/kin/d41554e3-a7fa-4b50-b4b3-d988b78b8396) | kin | Remote, region not stated: Remote | 2026-12-16 | audit / assessment: "audit reports" |
@@ -187,25 +183,25 @@
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 0 | 0 | 0 |  |
-| ashby | 4833 | 3772 | 60279 | 26 | 16 | 0 |  |
-| bamboohr | 12656 | 9827 | 51102 | 30 | 0 | 7 |  |
-| breezy | 3848 | 2742 | 26640 | 2 | 12 | 0 |  |
-| freelancer | 0 | 1 | 47 | 3 | 0 | 0 |  |
-| greenhouse | 11931 | 7682 | 213109 | 95 | 10 | 0 | slowed down 30 times |
-| hackernews | 0 | 1 | 708 | 0 | 0 | 0 |  |
-| himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
-| jobicy | 0 | 1 | 200 | 1 | 0 | 0 |  |
+| ashby | 4833 | 3772 | 60282 | 26 | 12 | 0 |  |
+| bamboohr | 12656 | 9825 | 51095 | 30 | 0 | 6 |  |
+| breezy | 3848 | 2742 | 26637 | 2 | 12 | 0 |  |
+| freelancer | 0 | 1 | 48 | 3 | 0 | 0 |  |
+| greenhouse | 11931 | 7679 | 213023 | 95 | 9 | 0 | slowed down 33 times |
+| hackernews | 0 | 1 | 707 | 0 | 0 | 0 |  |
+| himalayas | 0 | 1 | 200 | 1 | 0 | 0 |  |
+| jobicy | 0 | 1 | 200 | 2 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2537 | 1877 | 63177 | 12 | 0 | 0 |  |
+| lever | 2537 | 1877 | 63194 | 12 | 0 | 0 |  |
 | lever_eu | 126 | 84 | 3217 | 2 | 0 | 0 |  |
-| personio | 7471 | 4470 | 35411 | 1 | 1 | 0 | slowed down 35 times |
-| pinpoint | 964 | 880 | 17325 | 1 | 0 | 0 |  |
-| recruitee | 4173 | 1086 | 19265 | 5 | 3 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| personio | 7471 | 4138 | 32907 | 1 | 0 | 0 | slowed down 28 times |
+| pinpoint | 964 | 880 | 17323 | 1 | 0 | 0 |  |
+| recruitee | 4173 | 935 | 13454 | 1 | 29 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 99 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 13 | 0 | 0 | 0 |  |
-| smartrecruiters | 2881 | 2879 | 58957 | 11 | 0 | 0 |  |
-| teamtailor | 3804 | 1290 | 14681 | 0 | 0 | 0 |  |
-| traffit | 554 | 442 | 6320 | 21 | 0 | 0 |  |
-| weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 |  |
-| workable | 7498 | 582 | 11540 | 0 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| smartrecruiters | 2881 | 2879 | 58944 | 11 | 0 | 0 |  |
+| teamtailor | 3804 | 1290 | 14684 | 0 | 0 | 0 |  |
+| traffit | 554 | 442 | 6321 | 21 | 0 | 0 |  |
+| weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
+| workable | 7498 | 500 | 5240 | 2 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | workday | 5271 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
