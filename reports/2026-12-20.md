@@ -1,14 +1,10 @@
 # Job radar, 2026-12-20
 
-**Roles: 3 new, 100 still open. Parallel work: 0 new, 54 still open.**
+**Roles: 0 new, 100 still open. Parallel work: 0 new, 54 still open.**
 
 ## Roles: new today
 
-| Score | Role | Company | Where | Posted | Notes |
-|---|---|---|---|---|---|
-| 73 | [Lead Product Manager (Dashboards & Insights) - Remote - EMEA](https://jobs.ashbyhq.com/pencil/b3723e15-728b-4d88-963b-271120883f49) | pencil | Remote, Europe or worldwide: EMEA | 2026-12-17 |  |
-| 71 | [Product Manager](https://jobs.ashbyhq.com/growetalents/9693392d-2036-4002-9b13-22e9dab807f6) | growetalents | Remote, Europe or worldwide: Anywhere | 2026-12-10 |  |
-| 60 | [Data/BI Lead](https://jobs.ashbyhq.com/growetalents/305db94a-0dbd-46a5-ab20-42b93db1a8af) | growetalents | Remote, Europe or worldwide: Europe Remote | 2026-12-11 |  |
+Nothing new today.
 
 ## Parallel work (alongside the current contract): new today
 
@@ -38,6 +34,7 @@ Nothing new today.
 | 74 | [Product Owner (No-Code Analytics)](https://jobs.eu.lever.co/creatio/1a527336-a67d-4c5b-9693-702199b4d8bc) | creatio | Poland, remote: Poland (remote) | 2026-12-01 |  |
 | 73 | [Senior Technical Product Manager](https://job-boards.greenhouse.io/motivity/jobs/4559256009) | motivity | Remote, region not stated: Remote - Work from Home / Remote - work from home | 2026-12-18 |  |
 | 73 | [Senior Product Manager](https://job-boards.greenhouse.io/nozominetworks/jobs/4745042005) | nozominetworks | Text says remote from Poland or Europe: United States / Remote | 2026-12-04 |  |
+| 73 | [Lead Product Manager (Dashboards & Insights) - Remote - EMEA](https://jobs.ashbyhq.com/pencil/b3723e15-728b-4d88-963b-271120883f49) | pencil | Remote, Europe or worldwide: EMEA | 2026-12-17 |  |
 | 72 | [Development Manager - Executive reporting](https://apply.workable.com/j/281CFC05CF) | action1 | Poland, remote: Poland | 2026-09-10 |  |
 | 72 | [Solution Architect - Healthcare (Mid/Senior)](https://apply.workable.com/j/56A2695B4D) | exerizon | Poland, remote: Warsaw, Masovian Voivodeship, Poland | 2026-10-20 |  |
 | 72 | [Product Manager, Mobile Games Portfolio](https://apply.workable.com/j/6F1DF53051) | userwise-services | Poland, remote: Poland | 2026-11-10 |  |
@@ -47,6 +44,7 @@ Nothing new today.
 | 71 | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | enveritas | Remote, Europe or worldwide: Global - Remote Work | 2026-12-17 |  |
 | 71 | [Lead AI Solutions Engineer](https://job-boards.greenhouse.io/exadelinc/jobs/6136156004) | exadelinc | Poland, remote mentioned in the text: Bulgaria, Poland , Romania / Bulgaria, Poland , Romania | 2026-11-27 |  |
 | 71 | [Principal Product Manager - Professional Trading Tools & Experience](https://job-boards.greenhouse.io/okx/jobs/8004117003) | okx | Remote, Europe or worldwide: Remote Roles - EMEA | 2026-12-18 |  |
+| 71 | [Product Manager](https://jobs.ashbyhq.com/growetalents/9693392d-2036-4002-9b13-22e9dab807f6) | growetalents | Remote, Europe or worldwide: Anywhere | 2026-12-10 |  |
 | 71 | [Product Lead - Analytics & OLAP](https://jobs.ashbyhq.com/supabase/0cb7cb9d-adf2-4820-975e-f4ddd2028b01) | supabase | Remote, Europe or worldwide: Remote, Global | 2026-12-15 |  |
 | 71 | [Technology Product Manager - HR Systems](https://jobs.smartrecruiters.com/inpost/744000163412234) | inpost | Poland, office or hybrid: Warszawa, Województwo mazowieckie, pl | 2026-11-24 | office days |
 | 71 | [Senior Forward Deployed Engineer (AI Enablement)](https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Reddit | Remote, Europe or worldwide: Anywhere in the World |  |  |
@@ -112,12 +110,10 @@ Nothing new today.
 | 61 | [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8053142) | mongodb | Poland, remote mentioned in the text: Warsaw | 2026-12-08 |  |
 | 60 | [Business Intelligence Analyst (Bidding Platform)](https://job-boards.eu.greenhouse.io/rtbhouse/jobs/5000658101) | rtbhouse | Poland, remote mentioned in the text: Warsaw, Masovian Voivodeship, Poland / Poland | 2026-11-30 |  |
 | 60 | [Lead Business Intelligence Engineer](https://jobs.ashbyhq.com/aduro-advisors/cbf7365d-d73d-4782-97b8-7d854a84535d) | aduro-advisors | Remote, region not stated: Remote | 2026-12-17 |  |
+| 60 | [Data/BI Lead](https://jobs.ashbyhq.com/growetalents/305db94a-0dbd-46a5-ab20-42b93db1a8af) | growetalents | Remote, Europe or worldwide: Europe Remote | 2026-12-11 |  |
 | 60 | [Strategic Insights, Director / Sr. Director](https://jobs.ashbyhq.com/newtonx/157a759e-8b45-42d6-8218-71581fdc8ef2) | newtonx | Remote, region not stated: Remote | 2026-12-10 |  |
 | 60 | [AI Enablement and Learning Specialist](https://jobs.lever.co/superside/1c1c63a1-164b-42ef-9fc1-2ae12257d730) | superside | Remote, Europe or worldwide: EMEA (remote) | 2026-10-13 |  |
 | 60 | [Principal Product Manager – Database Change Governance, Security & Ecosystem Integrations (Remote, US-Based)](https://www.liquibase.com/company/careers?gh_jid=8011001) | liquibase | Remote, region not stated: Remote | 2026-10-19 |  |
-| 59 | [AI Enablement Expert](https://11bitstudios.recruitee.com/o/ai-enablement-expert) | 11bitstudios | Poland, remote mentioned in the text: Warszawa, Mazowieckie, Poland | 2026-11-09 |  |
-| 59 | [Software and Solution Architect](https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4880244101) | eqtpartners | Poland, office or hybrid: Warszawa, Masovian Voivodeship, Poland / Warsaw | 2026-12-20 | office days |
-| 59 | [Senior Solutions Engineer - Presales](https://job-boards.eu.greenhouse.io/lighthouse/jobs/5020412101) | lighthouse | Text says remote from Poland or Europe: Barcelona, Spain / Barcelona Office | 2026-12-17 |  |
 
 ## Parallel work: still open
 
@@ -184,25 +180,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 0 | 0 | 0 |  |
-| ashby | 4983 | 3905 | 63002 | 29 | 25 | 0 |  |
-| bamboohr | 12656 | 9822 | 51070 | 30 | 0 | 7 |  |
-| breezy | 3865 | 2759 | 26733 | 2 | 7 | 0 |  |
-| freelancer | 0 | 1 | 46 | 3 | 0 | 0 |  |
-| greenhouse | 11931 | 7673 | 212799 | 95 | 14 | 0 | slowed down 31 times |
+| ashby | 4983 | 3905 | 62997 | 29 | 17 | 0 |  |
+| bamboohr | 12656 | 9821 | 51062 | 30 | 0 | 6 |  |
+| breezy | 3865 | 2759 | 26740 | 2 | 0 | 0 |  |
+| freelancer | 0 | 1 | 54 | 3 | 0 | 0 |  |
+| greenhouse | 11931 | 7679 | 212918 | 95 | 8 | 0 | slowed down 25 times |
 | hackernews | 0 | 1 | 707 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 1 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1878 | 63049 | 12 | 0 | 0 |  |
-| lever_eu | 126 | 84 | 3217 | 2 | 0 | 0 |  |
-| personio | 7471 | 4453 | 35343 | 1 | 0 | 0 | slowed down 37 times |
-| pinpoint | 968 | 884 | 17552 | 1 | 0 | 0 |  |
-| recruitee | 4225 | 998 | 20565 | 0 | 55 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2538 | 1878 | 63046 | 12 | 0 | 0 |  |
+| lever_eu | 126 | 84 | 3201 | 2 | 0 | 0 |  |
+| personio | 7471 | 4376 | 34953 | 1 | 0 | 0 | slowed down 30 times |
+| pinpoint | 968 | 884 | 17557 | 1 | 0 | 0 |  |
+| recruitee | 4225 | 1118 | 21645 | 6 | 45 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 99 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 14 | 0 | 0 | 0 |  |
-| smartrecruiters | 2954 | 2952 | 60552 | 11 | 0 | 0 |  |
-| teamtailor | 3822 | 1299 | 14994 | 0 | 9 | 0 |  |
+| smartrecruiters | 2954 | 2952 | 60546 | 11 | 0 | 0 |  |
+| teamtailor | 3822 | 1299 | 14996 | 0 | 9 | 0 |  |
 | traffit | 561 | 447 | 6360 | 21 | 0 | 2 |  |
 | weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 499 | 7199 | 1 | 3 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 6443 | 6 | 45 | 0 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 1002 | 17816 | 2 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 6443 | 1 | 2 | 0 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
