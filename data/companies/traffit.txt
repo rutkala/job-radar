@@ -7,10 +7,13 @@
 a1sorter
 abalone
 acclaimagency
+adexcp
+agcautomotivepoland
 agroaplikacje
 airev
 airportwroclaw
 ajrecruitment
+ala
 aliorleasing
 amartus
 ambiscale
@@ -73,6 +76,7 @@ blueranklodz
 boldare
 boombit
 bossa
+bpceespl
 bpxsa
 brainhub
 breadhunter
@@ -152,6 +156,7 @@ emergeitsupport
 endego
 enetproduction
 erli
+erste
 estorelabs
 eurolinkgroup
 eurowelt
@@ -178,6 +183,7 @@ funcrafters
 fundacjaocalenie
 fusion
 giganci
+gigrouppl
 gispartner
 gogcom
 goldmanrecruitment
@@ -535,6 +541,7 @@ welove
 weryfino
 whitepress
 wilsons
+windturbines
 wingedit
 wkpoland
 woodpecker

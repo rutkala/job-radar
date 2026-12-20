@@ -96,6 +96,7 @@ adtech
 advancedagrilytics
 advancednavigation
 advancedrestoration
+advancell
 adventus
 adverum
 advmicrogrid

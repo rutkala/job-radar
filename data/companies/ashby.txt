@@ -76,9 +76,11 @@ acquird
 acquisition
 across-ai
 act-security
+actcareers
 activeloop
 activesite
 actual
+ad-hoc
 adapt
 adaption
 adaption-labs
@@ -88,6 +90,7 @@ adaptive-ml
 adaptivesecurity
 adapty-io
 adaptyv
+adc
 adclear
 addi
 additiveai
@@ -108,6 +111,7 @@ aerovect
 aerovy
 aescape
 aetherflux
+aevius
 afference
 affiniti
 affinity
@@ -117,6 +121,7 @@ agave
 agavegames
 agen
 agent
+agentdynamics
 agentio
 agentis-capital-advisors
 agentmail
@@ -196,6 +201,7 @@ alloyenterprises
 alloyriver
 allspice
 allswell
+allwage
 allwyn-corp
 almabase
 almedia
@@ -216,6 +222,7 @@ alta-ares
 altadaily
 altercall
 alternativepayments
+alterra-labs
 altimate
 altis
 altitude
@@ -240,6 +247,7 @@ america
 americaachieves
 american-housing
 american-turbines
+americanadvanced
 americanoperator
 americansupercritical
 ami
@@ -325,6 +333,7 @@ appfolio
 apple-roofing
 applied
 applied-behavioral-services
+appliedgeometry
 appliedlabs
 applike-group
 apply-opengradient
@@ -372,6 +381,7 @@ arenanet
 argolabs
 argon-ai
 argus
+arguslabs
 aries
 ariesglobal
 arini
@@ -387,6 +397,7 @@ arqu
 arrakis
 array-behavioral-care
 arrive
+arsenals
 artafinance
 artemis
 artemisanalytics
@@ -477,6 +488,7 @@ auctor
 audacious
 audiohook
 auditboard
+aufinity-group
 aufinity-group-gmbh
 auger
 augmodo
@@ -491,6 +503,7 @@ aureliussystems
 auror
 aurora-operations-inc
 aurorasolar
+austinsensing
 authenticins
 authorium
 authzed
@@ -599,6 +612,7 @@ bedrock-robotics
 bedrockocean
 beeble
 beeper
+beforepay
 believer
 belvo
 bem
@@ -606,6 +620,7 @@ ben
 bench
 benchling
 benchmarkhealth
+benchsci
 benepass
 benevity
 bento
@@ -629,6 +644,7 @@ beyondsports
 bhblasted
 bicara-therapeutics
 biconomy
+bidgely-inc
 bifrost
 big-leap-health
 bigeye
@@ -641,6 +657,7 @@ binance
 bind
 binti
 bio
+biobox
 biofire
 biograph
 bioptimizers
@@ -649,6 +666,7 @@ biorender-inc
 biostate-ai
 bird
 birdie
+birdwood
 bitcoin-talent-co
 bite
 bitewell
@@ -766,6 +784,7 @@ breadwinner
 breaker
 breakmark
 bree
+breeze
 brelle
 brellium
 brettonai
@@ -790,6 +809,7 @@ brooklinen
 brooklyn-health
 brookwood
 browserbase
+brumby
 brunswick
 bsteuern
 bubble
@@ -816,6 +836,7 @@ bunkerhillhealth
 bunny
 buoyant
 bureau
+burga
 burklandassociates
 buspatrol
 butterflymx
@@ -919,6 +940,7 @@ census
 centari
 center
 centerfield
+centinus
 centivo
 centralhq
 centralize
@@ -1075,6 +1097,7 @@ codes-health
 codesphere
 codeway
 codex
+codio
 coefficientgiving
 coframe
 cogent-security
@@ -1140,6 +1163,7 @@ comun
 conception
 concourse
 concoursetech
+concurrence
 condor-software
 conduct
 conductor
@@ -1148,6 +1172,7 @@ conductorone
 conduit
 conduit-health
 conduit-venture-labs
+conduitintelligence
 condukt
 conetic-group
 confiant
@@ -1196,6 +1221,7 @@ coretylynt
 corevc
 corgi
 coris
+corridian
 corridor
 corridor-advisors
 cortea
@@ -1246,6 +1272,7 @@ crogl
 crosby
 crossjoin-solutions
 crosswire
+crucibl
 cruisebound
 crunchbase
 crunchdao
@@ -1284,6 +1311,7 @@ cydea
 cygnify
 cylake-inc
 cylinderhealth
+cypherpunk
 cytix
 cyvl
 d-matrix
@@ -1414,6 +1442,7 @@ diffit
 digacore
 digg
 digichem
+dili
 diligencesquared
 dimension
 dimensional
@@ -1440,6 +1469,7 @@ dittoai
 diversified-botanics
 divineresearch
 dlc-inc
+dmodel
 dnsfilter
 docebo
 docker
@@ -1485,12 +1515,14 @@ drcomfort
 dreamhq
 dreamthree
 dressly
+driva
 drivewealth
 drogue
 dropyacht
 droyd
 dryft
 dstlry
+dtact
 dualentry
 dubclub
 duck-duck-go
@@ -1522,6 +1554,7 @@ earthforce
 ease-health
 eastwoodcleef
 easygenerator
+easysoft
 ecarxgroup
 echeloncareers
 echo
@@ -1529,6 +1562,7 @@ echomark
 echotwin
 edaclabs
 edge-node-ventures
+edgerunner-ai
 edia
 ediphi
 edisyl
@@ -1737,6 +1771,7 @@ fathom
 fauna-robotics
 faves
 favorited
+fazeshift
 featherlessai
 feathery
 feathr
@@ -1801,6 +1836,7 @@ firewall
 firewallaction
 fireworks
 fireworksai
+first-bite
 first-resonance
 firstbase
 firstbaseio
@@ -1904,6 +1940,7 @@ founders-factory
 foundry-for-good
 foundry-robotics
 fourier
+fours
 foursquare
 fourth-power
 fourtwothree
@@ -1933,6 +1970,7 @@ fresnosummit
 friendliai
 frontapp
 frontcareers
+frontera
 frontier
 frontier-health
 frontier-radiology
@@ -1990,6 +2028,7 @@ garage-door-doctor
 garden
 gardens
 gc-ai
+gdi
 gearset
 gecko-robotics
 gelato
@@ -2026,6 +2065,7 @@ genpeach
 genspark
 gensyn
 geobrowser
+geode-capital
 geoforce
 geordieai
 georgian
@@ -2043,6 +2083,7 @@ ghost
 giga-energy
 gigaml
 gigaton
+gigi
 gigs
 gigsafe
 gimlet
@@ -2084,6 +2125,7 @@ goodie-ai
 goodlord
 goodmaven
 goodparty
+goodrx
 goodship
 goodstack
 goody
@@ -2154,7 +2196,9 @@ groundtruthlabs
 grow-inc
 grow-therapy
 growe-talents
+growetalents
 growfig
+growly
 growtherapy
 growthprotocol
 growthtroops
@@ -2200,6 +2244,7 @@ happyhotel
 hapticarobotics
 harbor
 hargravetechnologies
+hargrove
 harmattan-ai
 harmonic
 harmonic-ai
@@ -2366,6 +2411,7 @@ humans-and
 humatahealth
 hume-ai
 humoniq
+huskeys
 hustlewing
 hutora
 hv
@@ -2491,6 +2537,7 @@ interfere
 internetbackyard
 interplay
 interrahealth
+interview-kickstart
 intology
 intrinsic
 intrinsic-safety
@@ -2515,6 +2562,7 @@ iridiumc
 iris
 irissoftwaregroup
 ironcladhq
+ironstead
 irreducible
 irregular
 isaacoperations
@@ -2729,6 +2777,7 @@ kranz-consulting
 krea
 krepling
 krew
+kronus
 kubera-health
 kueski
 kunin
@@ -2739,6 +2788,7 @@ kyanhealth
 kymathera
 kyp
 kyra
+kyrall
 labhouse
 ladder
 laelaps
@@ -2754,9 +2804,11 @@ landbase
 langchain
 langdock
 langfuse
+lanternhq
 lap
 lapel
 lark
+larridin
 lassie
 lat
 latacora
@@ -2862,6 +2914,7 @@ lindus
 lindushealth
 lindy
 linear
+linero
 lingodotdev
 lingopal
 links-academy
@@ -2903,7 +2956,9 @@ logiqal
 logos-space
 loki
 long-lake
+longtail-technologies
 loom
+loop-earplugs
 loopio
 loora
 loot-labs
@@ -2995,6 +3050,7 @@ makai-labs
 maki
 mako
 manager
+mandl
 mandolin
 mandrel
 maneuver-marketing
@@ -3115,6 +3171,7 @@ meridian-ai
 meridianlink
 meridio
 merkle
+mesh
 meshcapade
 meshy
 messa
@@ -3196,6 +3253,7 @@ mobilefirst
 modal
 modefair
 modelyst
+modern-industrials
 modernfertility
 modernfi
 moderntreasury
@@ -3228,6 +3286,7 @@ montecarlodata
 monterra
 montu-uk
 monumental
+monyocorp
 moonactive
 moonlake
 moonshot
@@ -3271,6 +3330,7 @@ munich-electrification
 mural
 muralpay
 museapp
+mustardseed
 mutiny
 muun
 mux
@@ -3347,6 +3407,7 @@ netboxlabs
 netease
 netgear
 nethermind
+netholabs
 netic
 netpreme
 netspend-careers-page
@@ -3410,6 +3471,7 @@ nomic
 nomos
 nooks
 nopan
+nopillo
 nord-security
 norm
 norm-ai
@@ -3561,6 +3623,7 @@ openly
 openrouter
 opensea
 openstandard
+opfoundation
 oplabs
 opsmill
 optimum
@@ -3585,6 +3648,8 @@ oscilar
 osmo
 oso
 ostium
+ostrom
+othram
 oumi
 ourritual
 outersignal
@@ -3593,6 +3658,7 @@ outpost
 outpostnow
 output
 outputinc
+outro-health
 outset
 outsmart
 outtake
@@ -3612,6 +3678,7 @@ oyster
 paceloangroup
 paddle
 padlet
+paid
 paireyewear
 palette-media
 palladio
@@ -3623,6 +3690,7 @@ pandektes
 pano-ai
 panoptyc
 panther-life-sciences
+pantograph
 paradigm
 paradigm-health
 paradigmai
@@ -3653,6 +3721,8 @@ passthrough
 pathos
 patlytics
 patreon
+patrianna
+patronus
 pave
 pavebank
 pavoi
@@ -3660,6 +3730,7 @@ pawp
 paxos
 paxoslabs
 payabli
+paymentology
 payrails
 payscale
 pch-digital
@@ -3672,6 +3743,7 @@ pearpop
 pebl
 peec
 peek
+pencil
 pennylane
 people-culture-talent
 people-data-labs
@@ -3717,6 +3789,7 @@ pioneer
 pirros
 pivot
 pivotal-health
+pivotrobotics
 pixaera
 plaid
 plain
@@ -3726,6 +3799,7 @@ planet
 planetary-scale
 planhat
 plasma
+plasma-industries
 plasmidsaurus
 platformed
 plaud
@@ -3760,9 +3834,11 @@ polaranalytics
 polaroid
 polarsteps
 polene-paris
+policylift
 polly
 polygon-labs
 polymarket
+pomelo-care
 poolside
 popl
 poseidonaero
@@ -3781,6 +3857,7 @@ praecipio
 pragmatike
 prairielearn
 pramaana-labs
+pravah
 praxipal
 predikt
 preemptive
@@ -3796,8 +3873,10 @@ primeintellect
 primer
 prior-labs
 prism
+privy
 probably-good
 probablygenetic
+probook
 procure
 procurementsciences
 procurepro
@@ -3833,6 +3912,7 @@ prox
 proxima
 proxima-fusion
 proximal
+prudentia-sciences
 psi
 publiccloudgroup
 pulse
@@ -3841,6 +3921,7 @@ pure
 pure-app
 purestorage
 pursuit
+puzzle-consulting-services
 pylon
 pylon-labs
 pythnetwork
@@ -3859,6 +3940,7 @@ quantcast
 quantexa
 quantstamp
 quantum
+quantumdiamonds
 quantware
 quarks-tech
 quartermaster
@@ -3906,8 +3988,10 @@ reaktor
 real
 realitydefender
 realmalliance
+reap
 rebar
 rebecca-school
+rebuild
 rebuy
 recall
 receptive
@@ -3931,6 +4015,7 @@ reflect-orbital
 reflectionai
 reflexrobotics
 reflow
+refractal
 reframesystems
 regard
 regent
@@ -3945,6 +4030,7 @@ relayprotocol
 relevanceai
 reliable-robotics
 relling
+remanence
 remarcable-inc
 remilia
 render
@@ -3966,6 +4052,7 @@ reserve
 reservoir-media
 reset
 reson8
+resonance
 response
 resq
 restate
@@ -3992,6 +4079,7 @@ ribbon-ai
 ridealso
 riff
 rightfoot
+righthandtalent
 rilla
 rillet
 riseguide
@@ -4073,6 +4161,7 @@ saturn
 savvy
 savvyinsurance-trellis
 savvymoney
+scaffold
 scaled-cognition
 scalemath
 scaler
@@ -4082,6 +4171,7 @@ scholarly
 schoolhouse-world
 sciforium
 scoreplay
+scorewarrior
 scout
 screenverse
 scribdinc
@@ -4099,12 +4189,14 @@ secfix
 second-front-systems
 second-nature
 seconddinner
+secureaiproject
 securebio
 secureframe
 security-level-5
 seifoundation
 sekai
 sellfire
+semaloop
 semgrep
 semperis
 seneca
@@ -4119,20 +4211,24 @@ sentry
 seon
 seqholdings
 sequence
+sequencing
 sequoia
 sereact
 serif
 serval
 serverobotics
 sesame
+sevenai
 sewer-ai
 sfcompute
+sfdata
 sfg20
 shaper
 shapes
 shapr3d
 share
 shepherd
+shield
 shift
 shiftkey
 shiftsmart
@@ -4166,16 +4262,21 @@ singular
 sio-logistics
 siro
 sisu
+sitecore
 sitemate
 siteminder
 skalar
 skelar
+sketchpro
+skiffra
+skiffra-ai
 skilljar
 skimmer
 skin-analytics
 skip
 skip-loans
 skipup
+skr-reisen
 skydio
 skydropx
 skylink
@@ -4227,8 +4328,10 @@ somnia
 sona
 sondermind
 sonio
+sophos
 sorare
 sorcerer
+soris
 sosafe
 sound-ventures
 source-multiplier
@@ -4253,6 +4356,8 @@ spendesk
 spexi
 sphere
 spherical
+spinorenergy
+spiral
 splitmetrics
 splitwise
 spotlight
@@ -4298,10 +4403,12 @@ stellic
 stensul
 stepful
 stepwork
+stic
 stickermule
 stigg
 stora
 stork
+story
 stout
 strala-ai
 strategic-growth-partners
@@ -4325,6 +4432,7 @@ substrate
 subzero
 successionai
 succinct
+suite-studios
 sully-ai
 summation
 summerhealth
@@ -4334,6 +4442,7 @@ sunnydata
 suno
 sunrise
 sunset
+supa-uk
 supabase
 supercell
 superdial
@@ -4355,6 +4464,7 @@ swoop
 sxaler
 sydecar
 sygaldry-technologies
+sylvan-labs
 sylvera
 symbiotic
 symmetry
@@ -4370,11 +4480,14 @@ t1energy
 taaraconnect
 tabs
 tabz
+tactiliarobotics
 tactiq
 tacto
+tae-power-solutions
 taekus
 tailor
 tailwind
+tailwindcare
 tako
 taktile
 talentdisruptors
@@ -4398,12 +4511,14 @@ tasman
 tavahealth
 tavily
 tavus
+taxforce
 taxo
 tdv
 teal-health
 tealhq
 teambridge
 teamdynamix
+teameigen
 teamworks
 tebi
 technitask
@@ -4424,13 +4539,16 @@ tenexlabs
 tenjin
 tennr
 tenor
+tensec
 tensorwave
 tensorzero
 terac
 teragenenergy
 teraswitch
+tereina
 terminal
 tern
+ternary
 terra
 terraai
 terrafirma
@@ -4444,7 +4562,9 @@ tesslcareers
 testgorilla
 teton
 tetrix
+tetsuwan
 textio
+textlayer
 teya
 teza-technologies
 tfc
@@ -4479,7 +4599,10 @@ thought-machine
 thread-ai
 thri5
 thrill-labs
+thrivo-wealth
 thumbtack
+thundercompute
+ticketure
 tides
 tiger
 tigerdata
@@ -4514,6 +4637,7 @@ tortus
 town
 traba
 tracebit
+tracelabs
 tracer
 tractable
 traction-wellness-group
@@ -4547,7 +4671,9 @@ trove
 trovehq
 trovy
 trucksmarter
+true-talent-solutions-partners
 truelayer
+truelinkfinancial
 truelogic
 truemed
 trulioo
@@ -4556,6 +4682,7 @@ trustly
 truvo
 tryalma
 tryp
+tunnl
 turbopuffer
 turnkey
 turnstile
@@ -4573,6 +4700,7 @@ tyrabiosciences
 tzafon
 uberall
 udisc
+uforce
 uhp-unlockhumanpotential
 uipath
 ultra
@@ -4581,6 +4709,7 @@ umbrel
 unblocked
 uncountable
 uncovr
+unicornpro
 unicourt
 unify
 union
@@ -4589,6 +4718,7 @@ uniswap
 unit
 unit410
 united-talent-agency
+uniti
 unity-advisory
 universe
 unlearn
@@ -4602,6 +4732,7 @@ upchurch
 upcodes
 upguard
 uplane
+uprootclean
 upside
 upside-tech
 uptimeai
@@ -4615,6 +4746,7 @@ valinor
 valkai
 valon
 valonvm
+valthos
 vandenboomassociates
 vanilla
 vanishid
@@ -4622,6 +4754,7 @@ vanta
 vantage
 vantageanalytics
 vapi
+variance
 vast
 vastai
 vaulted-deep
@@ -4647,10 +4780,13 @@ verge-genomics
 verisoul
 verkada
 verlo
+verne
 versemedical
 vertical-aerospace
+verticalsemi
 vertice
 verto
+verustruct
 vesta
 vetcove
 vibe
@@ -4680,6 +4816,7 @@ vizcom
 vizzia
 vlogic
 vmax
+vocca
 vogel
 voicemod
 voize
@@ -4693,6 +4830,7 @@ vooma
 vori
 vorticity
 vorto
+vote4anthony
 vow
 voxel
 voyant-photonics
@@ -4704,9 +4842,11 @@ vynca
 wabi
 wafer
 wagmo
+wakefield
 wallbit
 walrus
 walrusfi
+wander
 warp
 warren
 watershed
@@ -4722,6 +4862,7 @@ weave-grid
 weave-os
 weaviate
 webai
+webflow
 weekend
 welltech
 wellth
@@ -4738,10 +4879,12 @@ whisk
 whitecircle
 whoop
 widgetfactory
+wildfireenergy
 willow-health
 wilson
 wincent
 windborne-systems
+windfall
 windmill
 windranger
 winona
@@ -4750,6 +4893,7 @@ wisp
 wispr-flow
 wissen
 wistia
+withcherry
 withclutch
 withco
 withdaydream
@@ -4765,12 +4909,14 @@ woflow
 wokelo-ai
 wolfjaw-careers
 wonderful
+wonderly
 woodhouse-academy
 wordsmith
 workerbase
 workos
 workwhilejobs
 workyard
+worldlabs
 worldly
 worldmechanics
 wormholelabs
@@ -4778,6 +4924,7 @@ wraithwatch
 wrapbook
 writer
 wundergraph
+wursta
 wynd-labs
 xbowcareers
 xdof
@@ -4786,6 +4933,7 @@ xenon
 xephyr
 xero
 xlabs
+xnrgy-climate-systems
 xona-space
 xyme
 xyz-reality
@@ -4805,6 +4953,7 @@ yutori
 zania
 zapier
 zayzoon
+zeal-network
 zed
 zeely
 zefir
@@ -4816,6 +4965,7 @@ zenjob
 zeno
 zenos
 zero
+zerohomes
 zeromark
 zerorfi
 zettabyte-space
