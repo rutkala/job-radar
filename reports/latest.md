@@ -1,20 +1,16 @@
-# Job radar, 2026-12-21
+# Job radar, 2026-12-22
 
-**Roles: 5 new, 100 still open. Parallel work: 0 new, 52 still open.**
+**Roles: 0 new, 100 still open. Parallel work: 1 new, 51 still open.**
 
 ## Roles: new today
 
-| Score | Role | Company | Where | Posted | Notes |
-|---|---|---|---|---|---|
-| 69 | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438) | elastic | Poland, remote mentioned in the text: Poland / United States | 2026-12-21 |  |
-| 69 | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://job-boards.greenhouse.io/referralsuseonly/jobs/8507522) | referralsuseonly | Poland, remote mentioned in the text: Canada; Greece; Ireland; Israel; Poland; Portugal; Spain; Sw | 2026-12-21 |  |
-| 51 | [Manager SOX AI & Analytics](https://jobs.smartrecruiters.com/abbvie/3743990017559516) | abbvie | Poland, office or hybrid: Kraków, LESSER POLAND VOIVODESHIP, pl | 2026-12-21 | office days |
-| 48 | [Senior BI & Microsoft Fabric Engineer](https://rits.traffit.com/public/an/3d7209db9ae2aaccb4af0723efed9e656e637a2b36773d3d?source=career_page) | rits | Location unclear, remote mentioned:  | 2026-12-21 |  |
-| 45 | [Director Research & Data Analytics](https://coleridgeinitiative.bamboohr.com/careers/116) | coleridgeinitiative | Remote, region not stated: (remote) |  |  |
+Nothing new today.
 
 ## Parallel work (alongside the current contract): new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 96 | [Senior Fullstack Engineer with PowerBI - Freelance](https://apply.workable.com/j/491809B2E3) | netguru | Poland, remote: Poznań, Greater Poland Voivodeship, Poland | 2026-12-16 | freelance / contract: "freelance"; freelance / contract (in text): "freelancer" |
 
 ## Roles: still open
 
@@ -59,9 +55,11 @@ Nothing new today.
 | 69 | [Analytics Manager](https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941669101) | moniepoint | Poland, remote: Remote, Poland / Moniepoint Headquaters | 2026-11-12 |  |
 | 69 | [Finance Reporting Lead](https://job-boards.eu.greenhouse.io/readdle70/jobs/5019138101) | readdle70 | Poland, remote: Warsaw, Stockholm, Remote / Remote | 2026-12-18 |  |
 | 69 | [Principal Consultant, Data Integration and BI / India Operations](https://job-boards.greenhouse.io/mhi/jobs/5062615003) | mhi | Remote, Europe or worldwide: Remote, India / International, Remote | 2026-12-03 |  |
+| 69 | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://job-boards.greenhouse.io/referralsuseonly/jobs/8507522) | referralsuseonly | Poland, remote mentioned in the text: Canada; Greece; Ireland; Israel; Poland; Portugal; Spain; Sw | 2026-12-21 |  |
 | 69 | [Senior Product Manager, Analytics Features](https://jobicy.com/jobs/154650-senior-product-manager-analytics-features) | RevenueCat | Remote, Europe or worldwide: EMEA, Canada, USA | 2026-12-06 |  |
 | 69 | [Engineering - Internal AI Transformation](https://jobs.ashbyhq.com/ElevenLabs/a3097257-a07a-4a7e-b9fe-b8555c1a0fa7) | elevenlabs | Poland, remote: United Kingdom, Dublin, New York, Germany, Poland, Sweden, I | 2026-12-14 |  |
 | 69 | [Head of Data & Analytics (iGaming)](https://jobs.ashbyhq.com/onhires/6c041e7f-0e4f-44e5-8ab5-1fc99820377e) | onhires | Remote, Europe or worldwide: Europe (remote), Ukraine | 2026-11-26 |  |
+| 69 | [Senior Product Manager (Product Operations and Analytics) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438) | elastic | Poland, remote mentioned in the text: Poland / United States | 2026-12-21 |  |
 | 69 | [Product Manager, Reporting](https://www.asana.com/jobs/apply/8318702?gh_jid=8318702) | asana | Poland, remote mentioned in the text: Warsaw | 2026-12-17 |  |
 | 69 | [AI Automation Strategy architect](https://www.freelancer.com/projects/ai-automation/Automation-Strategy-architect) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  |  |
 | 68 | [Senior Power BI & AI Automation Engineer (zdalnie)](https://beinit.traffit.com/public/an/a50165da7e8c5a0443fb2a9e864bc49e755a745874513d3d?source=career_page) | beinit | Poland, remote: Warszawa, Polska | 2026-12-17 |  |
@@ -118,8 +116,6 @@ Nothing new today.
 | 60 | [Lead Business Intelligence Engineer](https://jobs.ashbyhq.com/aduro-advisors/cbf7365d-d73d-4782-97b8-7d854a84535d) | aduro-advisors | Remote, region not stated: Remote | 2026-12-17 |  |
 | 60 | [Data/BI Lead](https://jobs.ashbyhq.com/growetalents/305db94a-0dbd-46a5-ab20-42b93db1a8af) | growetalents | Remote, Europe or worldwide: Europe Remote | 2026-12-11 |  |
 | 60 | [Strategic Insights, Director / Sr. Director](https://jobs.ashbyhq.com/newtonx/157a759e-8b45-42d6-8218-71581fdc8ef2) | newtonx | Remote, region not stated: Remote | 2026-12-10 |  |
-| 60 | [AI Enablement and Learning Specialist](https://jobs.lever.co/superside/1c1c63a1-164b-42ef-9fc1-2ae12257d730) | superside | Remote, Europe or worldwide: EMEA (remote) | 2026-10-13 |  |
-| 60 | [Principal Product Manager – Database Change Governance, Security & Ecosystem Integrations (Remote, US-Based)](https://www.liquibase.com/company/careers?gh_jid=8011001) | liquibase | Remote, region not stated: Remote | 2026-10-19 |  |
 
 ## Parallel work: still open
 
@@ -133,7 +129,6 @@ Nothing new today.
 | 87 | [Data Engineer, AI & Analytics (Remote - Contractor)](https://jobs.ashbyhq.com/masabi/9bab4382-fdaa-476e-b7f4-5ee746005e5b) | masabi | Poland, remote: Poland | 2026-11-26 | freelance / contract: "contractor"; freelance / contract (in text): "contract role"; short-term (up to 12 months): "12-month fixed-term contract" |
 | 87 | [Data Analyst Resume Preparation](https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 87 | [Sales Analytics Dashboard and Insights](https://www.freelancer.com/projects/data-analysis/Sales-Analytics-Dashboard-Insights) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
-| 87 | [Interactive KPI Dashboard Development](https://www.freelancer.com/projects/data-visualization/Interactive-KPI-Dashboard-Development) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 87 | [Power BI Retail Sales Dashboard -- 2](https://www.freelancer.com/projects/sql/Power-Retail-Sales-Dashboard) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 86 | [Data Platform Product Owner / Business Analyst](https://jobs.lever.co/margo-group/227cc1e8-7106-441b-af26-436cbdf9caa8) | margo-group | Poland, remote: Warsaw (remote) | 2026-09-28 | freelance / contract: "contract" |
 | 81 | [Marketing Analytics AI Research Contributor](https://jobs.ashbyhq.com/aptura/2accfded-9a2d-4850-b267-917c81f9d523) | aptura | Remote, Europe or worldwide: Global | 2026-10-19 | freelance / contract: "contract"; freelance / contract (in text): "independent contractor" |
@@ -184,25 +179,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 1 | 0 | 0 |  |
-| ashby | 4983 | 3905 | 62803 | 29 | 0 | 0 |  |
-| bamboohr | 12656 | 9813 | 50844 | 30 | 0 | 9 |  |
-| breezy | 3865 | 2756 | 26063 | 2 | 3 | 0 |  |
-| freelancer | 0 | 1 | 52 | 2 | 0 | 0 |  |
-| greenhouse | 11931 | 7665 | 212053 | 96 | 3 | 0 | slowed down 36 times |
+| ashby | 4983 | 3902 | 62729 | 29 | 3 | 0 |  |
+| bamboohr | 12656 | 9812 | 50848 | 29 | 0 | 9 |  |
+| breezy | 3865 | 2754 | 26081 | 2 | 5 | 0 |  |
+| freelancer | 0 | 1 | 49 | 2 | 0 | 0 |  |
+| greenhouse | 11931 | 7661 | 211438 | 95 | 6 | 0 | slowed down 37 times |
 | hackernews | 0 | 1 | 706 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 1 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1873 | 62207 | 12 | 5 | 0 |  |
-| lever_eu | 126 | 84 | 3205 | 2 | 0 | 0 |  |
-| personio | 7471 | 4467 | 35302 | 1 | 2 | 0 | slowed down 36 times |
-| pinpoint | 968 | 884 | 17553 | 1 | 0 | 0 |  |
-| recruitee | 4225 | 618 | 11092 | 5 | 28 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2538 | 1873 | 62596 | 12 | 5 | 0 |  |
+| lever_eu | 126 | 84 | 3191 | 2 | 0 | 0 |  |
+| personio | 7471 | 4413 | 34812 | 1 | 3 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| pinpoint | 968 | 884 | 17515 | 1 | 0 | 0 |  |
+| recruitee | 4225 | 758 | 13518 | 0 | 37 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 99 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 13 | 0 | 0 | 0 |  |
-| smartrecruiters | 2954 | 2952 | 60399 | 12 | 0 | 0 |  |
-| teamtailor | 3822 | 1298 | 14914 | 0 | 1 | 0 |  |
-| traffit | 561 | 447 | 6276 | 23 | 0 | 0 |  |
+| smartrecruiters | 2954 | 2952 | 60348 | 9 | 0 | 0 |  |
+| teamtailor | 3822 | 1298 | 14860 | 0 | 1 | 0 |  |
+| traffit | 561 | 447 | 6269 | 22 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 541 | 8204 | 0 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 530 | 18806 | 1 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | workday | 6443 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
