@@ -1,4 +1,4 @@
-# Job radar, 2026-12-23
+# Job radar, 2026-12-24
 
 **Roles: 0 new, 100 still open. Parallel work: 0 new, 54 still open.**
 
@@ -88,9 +88,6 @@ Nothing new today.
 | 64 | [Product Manager](https://jobs.ashbyhq.com/fresnosummit/0d4c1b87-cc00-40ab-b21a-b9d95dbb8157) | fresnosummit | Remote, region not stated: Remote | 2026-12-07 |  |
 | 64 | [AI / ML Consultant](https://jobs.lever.co/crosslaketech/12c592e5-7682-452c-bd3a-3bc73e8353ac) | crosslaketech | Remote, Europe or worldwide: Remote (Europe) (remote) | 2026-09-24 |  |
 | 64 | [Senior Technical Product Manager – Tracking Data (m/f/d)](https://jobs.smartrecruiters.com/redcare-pharmacy/744000167618549) | redcare-pharmacy | Text says remote from Poland or Europe: Köln, NRW, de | 2026-12-17 |  |
-| 64 | [Consulting Pre-Sales Systems Engineer, Strategics - Comcast](https://weworkremotely.com/remote-jobs/everpure-consulting-pre-sales-systems-engineer-strategics-comcast?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
-| 64 | [Director, Systems (Presales) Engineering Strategics - FSI - UK](https://weworkremotely.com/remote-jobs/everpure-director-systems-presales-engineering-strategics-fsi-uk?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
-| 64 | [Pre-Sales Systems Engineer, Commercial - AL/TN/GA](https://weworkremotely.com/remote-jobs/everpure-pre-sales-systems-engineer-commercial-al-tn-ga?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote, Europe or worldwide: Anywhere in the World |  |  |
 | 63 | [Head of AI Transformation](https://boombit.traffit.com/public/an/9e3628fd1e9a066426eeb39305123b39324e3065?source=career_page) | boombit | Text says remote from Poland or Europe:  | 2026-12-08 |  |
 | 63 | [Sr. Fabric Technical Data Architect - Remote](https://job-boards.greenhouse.io/hermansoncompany/jobs/5461854008) | hermansoncompany | Remote, region not stated: Remote | 2026-12-02 |  |
 | 63 | [Microsoft Fabric Consultant (Flexible Part-Time) (K/M)](https://neontri.traffit.com/public/an/8da92446efa6d3a18cbfe1b21e7ed72b70622b69?source=career_page) | neontri | Location unclear, remote mentioned:  | 2026-12-22 |  |
@@ -114,6 +111,9 @@ Nothing new today.
 | 60 | [AI Enablement and Learning Specialist](https://jobs.lever.co/superside/1c1c63a1-164b-42ef-9fc1-2ae12257d730) | superside | Remote, Europe or worldwide: EMEA (remote) | 2026-10-13 |  |
 | 60 | [Principal Product Manager – Database Change Governance, Security & Ecosystem Integrations (Remote, US-Based)](https://www.liquibase.com/company/careers?gh_jid=8011001) | liquibase | Remote, region not stated: Remote | 2026-10-19 |  |
 | 59 | [AI Enablement Expert](https://11bitstudios.recruitee.com/o/ai-enablement-expert) | 11bitstudios | Poland, remote mentioned in the text: Warszawa, Mazowieckie, Poland | 2026-11-09 |  |
+| 59 | [Software and Solution Architect](https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4880244101) | eqtpartners | Poland, office or hybrid: Warszawa, Masovian Voivodeship, Poland / Warsaw | 2026-12-24 | office days |
+| 59 | [Senior Solutions Engineer - Presales](https://job-boards.eu.greenhouse.io/lighthouse/jobs/5020412101) | lighthouse | Text says remote from Poland or Europe: Barcelona, Spain / Barcelona Office | 2026-12-17 |  |
+| 59 | [Analytics Implementation Consultant](https://job-boards.eu.greenhouse.io/sportygroup/jobs/4933981101) | sportygroup | Remote, Europe or worldwide: Europe - Remote | 2026-09-22 |  |
 
 ## Parallel work: still open
 
@@ -180,25 +180,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 1 | 0 | 0 |  |
-| ashby | 4983 | 3899 | 62727 | 27 | 3 | 0 |  |
-| bamboohr | 12656 | 9806 | 50693 | 29 | 0 | 7 |  |
-| breezy | 3865 | 2750 | 25977 | 2 | 4 | 0 |  |
-| freelancer | 0 | 1 | 44 | 3 | 0 | 0 |  |
-| greenhouse | 11931 | 7634 | 210819 | 93 | 29 | 0 | slowed down 35 times |
-| hackernews | 0 | 1 | 705 | 0 | 0 | 0 |  |
+| ashby | 4983 | 3896 | 62786 | 27 | 5 | 0 |  |
+| bamboohr | 12656 | 9805 | 50687 | 29 | 0 | 4 |  |
+| breezy | 3865 | 2749 | 26036 | 2 | 4 | 0 |  |
+| freelancer | 0 | 1 | 51 | 1 | 0 | 0 |  |
+| greenhouse | 11931 | 7640 | 211215 | 95 | 6 | 0 | slowed down 29 times |
+| hackernews | 0 | 1 | 704 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1872 | 62173 | 12 | 1 | 0 |  |
-| lever_eu | 126 | 83 | 3155 | 2 | 1 | 0 |  |
-| personio | 7471 | 4119 | 32430 | 2 | 2 | 0 | slowed down 36 times |
-| pinpoint | 968 | 882 | 17505 | 1 | 2 | 0 |  |
-| recruitee | 4225 | 935 | 17634 | 4 | 28 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2538 | 1858 | 62557 | 12 | 15 | 0 |  |
+| lever_eu | 126 | 83 | 3130 | 2 | 1 | 0 |  |
+| personio | 7471 | 4464 | 35610 | 2 | 2 | 0 | slowed down 36 times |
+| pinpoint | 968 | 880 | 17437 | 0 | 4 | 0 |  |
+| recruitee | 4225 | 728 | 13707 | 0 | 45 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 12 | 0 | 0 | 0 |  |
-| smartrecruiters | 2954 | 2952 | 60243 | 9 | 0 | 0 |  |
-| teamtailor | 3822 | 1298 | 14978 | 0 | 0 | 0 |  |
-| traffit | 561 | 447 | 6282 | 24 | 0 | 0 |  |
+| smartrecruiters | 2954 | 2952 | 60201 | 9 | 0 | 0 |  |
+| teamtailor | 3822 | 1298 | 14962 | 0 | 0 | 0 |  |
+| traffit | 561 | 447 | 6277 | 24 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 653 | 11762 | 1 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 499 | 17057 | 1 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | workday | 6443 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
