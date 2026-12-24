@@ -1,10 +1,12 @@
 # Job radar, 2026-12-24
 
-**Roles: 0 new, 100 still open. Parallel work: 0 new, 54 still open.**
+**Roles: 1 new, 100 still open. Parallel work: 0 new, 54 still open.**
 
 ## Roles: new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 45 | [Football - Data & Analytics Lead](https://canadasoccer.bamboohr.com/careers/64) | canadasoccer | Remote, region not stated: (remote) |  |  |
 
 ## Parallel work (alongside the current contract): new today
 
@@ -180,25 +182,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 1 | 0 | 0 |  |
-| ashby | 4983 | 3896 | 62786 | 27 | 5 | 0 |  |
-| bamboohr | 12656 | 9805 | 50687 | 29 | 0 | 4 |  |
-| breezy | 3865 | 2749 | 26036 | 2 | 4 | 0 |  |
-| freelancer | 0 | 1 | 51 | 1 | 0 | 0 |  |
-| greenhouse | 11931 | 7640 | 211215 | 95 | 6 | 0 | slowed down 29 times |
-| hackernews | 0 | 1 | 704 | 0 | 0 | 0 |  |
+| ashby | 4983 | 3893 | 62744 | 27 | 6 | 0 |  |
+| bamboohr | 12656 | 9800 | 50677 | 30 | 0 | 8 |  |
+| breezy | 3865 | 2749 | 26070 | 2 | 2 | 0 |  |
+| freelancer | 0 | 1 | 52 | 1 | 0 | 0 |  |
+| greenhouse | 11931 | 7634 | 205302 | 93 | 3 | 0 | slowed down 35 times |
+| hackernews | 0 | 1 | 703 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1858 | 62557 | 12 | 15 | 0 |  |
-| lever_eu | 126 | 83 | 3130 | 2 | 1 | 0 |  |
-| personio | 7471 | 4464 | 35610 | 2 | 2 | 0 | slowed down 36 times |
-| pinpoint | 968 | 880 | 17437 | 0 | 4 | 0 |  |
-| recruitee | 4225 | 728 | 13707 | 0 | 45 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2538 | 1858 | 62050 | 12 | 14 | 0 |  |
+| lever_eu | 126 | 83 | 3099 | 2 | 0 | 0 |  |
+| personio | 7471 | 4438 | 35366 | 2 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| pinpoint | 968 | 880 | 17496 | 0 | 3 | 0 |  |
+| recruitee | 4225 | 744 | 15630 | 5 | 22 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 12 | 0 | 0 | 0 |  |
-| smartrecruiters | 2954 | 2952 | 60201 | 9 | 0 | 0 |  |
-| teamtailor | 3822 | 1298 | 14962 | 0 | 0 | 0 |  |
+| smartrecruiters | 2954 | 2952 | 60200 | 9 | 0 | 0 |  |
+| teamtailor | 3822 | 1298 | 14876 | 0 | 0 | 0 |  |
 | traffit | 561 | 447 | 6277 | 24 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 499 | 17057 | 1 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 611 | 6136 | 0 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | workday | 6443 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
