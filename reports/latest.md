@@ -1,18 +1,14 @@
 # Job radar, 2026-12-25
 
-**Roles: 1 new, 100 still open. Parallel work: 1 new, 53 still open.**
+**Roles: 0 new, 100 still open. Parallel work: 0 new, 54 still open.**
 
 ## Roles: new today
 
-| Score | Role | Company | Where | Posted | Notes |
-|---|---|---|---|---|---|
-| 45 | [Senior Power BI Developer](https://jobs.smartrecruiters.com/cdprojektred/744000167649969) | cdprojektred | Poland, office or hybrid: Warsaw, Masovian Voivodeship, pl | 2026-12-17 | office days |
+Nothing new today.
 
 ## Parallel work (alongside the current contract): new today
 
-| Score | Role | Company | Where | Posted | Notes |
-|---|---|---|---|---|---|
-| 76 | [Pengembangan Aplikasi Web Rekrutmen Custom (ATS) dengan AI CV Screening, WhatsApp API & Analytics](https://www.freelancer.com/projects/full-stack-development/Pengembangan-Aplikasi-Web-Rekrutmen) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelancer" |
+Nothing new today.
 
 ## Roles: still open
 
@@ -142,6 +138,7 @@
 | 78 | [Microsoft Fabric Consultant (Flexible Part-Time) (K/M)](https://neontri.traffit.com/public/an/8da92446efa6d3a18cbfe1b21e7ed72b70622b69?source=career_page) | neontri | Location unclear, remote mentioned:  | 2026-12-22 | part-time: "part-time" |
 | 77 | [Build a School Data Platform with Automated Imports, Dashboards and Reports](https://www.freelancer.com/projects/informatica-powercenter-etl/Build-School-Data-Platform-with) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 76 | [Senior Data Analyst](https://job-boards.greenhouse.io/nearform/jobs/7732200003) | nearform | Poland, remote mentioned in the text: Poland | 2026-11-19 | short-term (up to 12 months): "3 month initial contract" |
+| 76 | [Pengembangan Aplikasi Web Rekrutmen Custom (ATS) dengan AI CV Screening, WhatsApp API & Analytics](https://www.freelancer.com/projects/full-stack-development/Pengembangan-Aplikasi-Web-Rekrutmen) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelancer" |
 | 74 | [Consultant, Business Intelligence](https://job-boards.greenhouse.io/apiphani/jobs/5236591007) | apiphani | Remote, region not stated: Remote | 2026-11-09 | part-time: "part-time" |
 | 74 | [Senior Power BI Analytics Engineer – Remote (US)](https://job-boards.greenhouse.io/aspenviewtech/jobs/4414791009) | aspenviewtech | Remote, other timezone, open to people abroad: United States / HQ | 2026-11-07 | other timezone (late-afternoon work): "u.s. business hours" |
 | 74 | [Senior Quantitative Analyst](https://job-boards.greenhouse.io/fschumacherco/jobs/5386985008) | fschumacherco | Text says remote from Poland or Europe: Remote - Greece / 459 | 2026-10-27 | short-term (up to 12 months): "12 month contract" |
@@ -183,25 +180,25 @@
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 1 | 0 | 0 |  |
-| ashby | 4983 | 3888 | 62724 | 27 | 11 | 0 |  |
-| bamboohr | 12656 | 9798 | 50673 | 30 | 0 | 8 |  |
-| breezy | 3865 | 2747 | 26071 | 2 | 3 | 0 |  |
+| ashby | 4983 | 3888 | 62683 | 26 | 8 | 0 |  |
+| bamboohr | 12656 | 9796 | 50662 | 30 | 0 | 9 |  |
+| breezy | 3865 | 2747 | 26068 | 2 | 2 | 0 |  |
 | freelancer | 0 | 1 | 52 | 2 | 0 | 0 |  |
-| greenhouse | 11931 | 7633 | 210724 | 92 | 3 | 0 | slowed down 33 times |
+| greenhouse | 11931 | 7630 | 210859 | 93 | 3 | 0 | slowed down 36 times |
 | hackernews | 0 | 1 | 703 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1857 | 61977 | 11 | 15 | 0 |  |
+| lever | 2538 | 1857 | 61436 | 11 | 1 | 0 |  |
 | lever_eu | 126 | 83 | 3098 | 2 | 0 | 0 |  |
-| personio | 7471 | 4463 | 35510 | 2 | 0 | 0 | slowed down 37 times |
-| pinpoint | 968 | 877 | 17481 | 0 | 5 | 0 |  |
-| recruitee | 4225 | 731 | 13272 | 0 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| personio | 7471 | 4148 | 32869 | 2 | 0 | 0 | slowed down 25 times |
+| pinpoint | 968 | 876 | 17484 | 0 | 4 | 0 |  |
+| recruitee | 4225 | 946 | 14675 | 6 | 10 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 12 | 0 | 0 | 0 |  |
-| smartrecruiters | 2954 | 2952 | 60136 | 9 | 0 | 0 |  |
-| teamtailor | 3822 | 1298 | 14980 | 0 | 0 | 0 |  |
+| smartrecruiters | 2954 | 2952 | 60132 | 9 | 0 | 0 |  |
+| teamtailor | 3822 | 1298 | 14981 | 0 | 0 | 0 |  |
 | traffit | 561 | 447 | 6275 | 24 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 498 | 8843 | 0 | 4 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 6443 | 1 | 2 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 667 | 9473 | 2 | 2 | 0 | slowed down 35 times |
+| workday | 6443 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
